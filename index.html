@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="小日子">
+  <meta name="theme-color" content="#fffcf3">
+  <meta name="format-detection" content="telephone=no">
+  <title>little days · 小动物日记手账 V4</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/apple-touch-icon-180.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        little days
+        <small>MY TINY DIARY · V4</small>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-avatar" id="currentAvatar"></div>
+        <div class="profile-meta">
+          <strong id="currentName">Tsuki</strong>
+          <small id="currentTagline">慢悠悠喝茶，把月光藏进口袋</small>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="主导航">
+        <button type="button" class="active" data-page="diary">✎ 日记</button>
+        <button type="button" data-page="calendar">▦ 日历</button>
+        <button type="button" data-page="archive">☰ 全部</button>
+        <button type="button" data-page="summary">✦ 年度特刊</button>
+      </nav>
+
+      <div class="side-title">MY LITTLE ANIMALS</div>
+      <div class="animal-list" id="animals"></div>
+
+      <div class="side-footer">
+        <button type="button" class="ghost-btn" id="exportBackupBtn">导出 JSON 备份</button>
+        <button type="button" class="ghost-btn" id="importBackupBtn">导入 JSON 备份</button>
+        <input type="file" id="importBackupInput" accept="application/json,.json" hidden>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="top-bar">
+        <div>
+          <h1 id="pageTitle">今天的记录</h1>
+          <p id="subtitle">每一段日常，都值得被认真收藏。</p>
+        </div>
+        <div class="top-actions">
+          <button type="button" class="mobile-tools-btn" id="mobileToolsBtn" aria-label="备份与安装指南">⋯</button>
+          <button type="button" class="primary-btn" id="newEntryBtn">＋ 写日记</button>
+        </div>
+      </header>
+
+      <div class="mobile-animal-strip" id="mobileAnimalStrip" aria-label="切换陪伴小动物"></div>
+
+      <div class="demo-banner" id="demoBanner" hidden>
+        <span>当前包含 4 篇示例手账，方便预览不同小动物的专属自动排版与装饰。</span>
+        <div class="demo-banner-actions">
+          <button type="button" id="clearDemoBtn">清空示例</button>
+          <button type="button" id="dismissDemoBtn">知道了</button>
+        </div>
+      </div>
+
+      <!-- Page: Diary -->
+      <section id="diaryPage" class="page-section">
+        <div class="calendar-card compact">
+          <div class="cal-head">
+            <button type="button" id="prevMonthBtn" aria-label="上个月">‹</button>
+            <strong id="monthLabel"></strong>
+            <button type="button" id="todayBtn" class="today-pill">今天</button>
+            <button type="button" id="nextMonthBtn" aria-label="下个月">›</button>
+          </div>
+          <div class="cal-grid" id="calendarGrid"></div>
+        </div>
+
+        <div class="section-toolbar">
+          <h2 id="dateTitle">今日手账</h2>
+          <span class="muted" id="countLabel"></span>
+        </div>
+
+        <div class="entries-list" id="entries"></div>
+      </section>
+
+      <!-- Page: Full Calendar -->
+      <section id="calendarPage" class="page-section" hidden>
+        <div class="calendar-card full">
+          <div class="cal-head">
+            <button type="button" id="fullPrevMonthBtn" aria-label="上个月">‹</button>
+            <strong id="fullMonthLabel"></strong>
+            <span class="month-stats" id="fullMonthStats"></span>
+            <button type="button" id="fullNextMonthBtn" aria-label="下个月">›</button>
+          </div>
+          <div class="cal-grid full" id="fullCalendarGrid"></div>
+        </div>
+
+        <div class="section-toolbar">
+          <h2 id="fullDateTitle">选中日期</h2>
+          <span class="muted" id="fullCountLabel"></span>
+        </div>
+        <div class="entries-list" id="fullCalendarEntries"></div>
+      </section>
+
+      <!-- Page: All / Archive -->
+      <section id="archivePage" class="page-section" hidden>
+        <div class="filter-bar">
+          <input type="search" id="searchInput" placeholder="搜索标题、正文或心情……">
+          <select id="filterAnimal">
+            <option value="">全部小动物</option>
+          </select>
+          <select id="filterMood">
+            <option value="">全部心情</option>
+          </select>
+          <select id="filterStyle">
+            <option value="">全部卡片样式</option>
+          </select>
+        </div>
+        <div class="section-toolbar">
+          <h2>时间轴手账</h2>
+          <span class="muted" id="archiveCountLabel"></span>
+        </div>
+        <div class="entries-list" id="archiveEntries"></div>
+      </section>
+
+      <!-- Page: Annual Summary -->
+      <section id="summaryPage" class="page-section" hidden>
+        <div class="summary-toolbar">
+          <label class="year-picker">
+            选择年份
+            <select id="summaryYearSelect"></select>
+          </label>
+          <div class="summary-actions">
+            <button type="button" class="secondary-btn" id="exportSummaryTxtBtn">导出文本 TXT</button>
+            <button type="button" class="primary-btn" id="exportSummaryPngBtn">导出高清年度特刊 PNG</button>
+          </div>
+        </div>
+
+        <div class="magazine-sheet">
+          <div class="magazine-masthead">
+            <span class="mag-eyebrow">LITTLE DAYS · MY YEAR IN LITTLE MOMENTS</span>
+            <h2 id="summaryHeading">年度特刊</h2>
+            <p id="summarySubtitle" class="muted"></p>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-card"><strong id="daysCount">0</strong><span>记录天数</span></div>
+            <div class="stat-card"><strong id="wordsCount">0</strong><span>累计字数</span></div>
+            <div class="stat-card"><strong id="photosCount">0</strong><span>珍藏照片</span></div>
+            <div class="stat-card highlight">
+              <div class="top-animal-stat">
+                <span id="topAnimalBadge"></span>
+                <strong id="topAnimalName">Tsuki</strong>
+              </div>
+              <span>年度陪伴伙伴</span>
+            </div>
+          </div>
+
+          <div class="magazine-panel">
+            <h3>月度记录轨迹</h3>
+            <div class="month-chart" id="monthChart"></div>
+          </div>
+
+          <div class="magazine-two-col">
+            <div class="magazine-panel">
+              <h3>最常陪伴的小动物</h3>
+              <div class="companion-list" id="companionList"></div>
+            </div>
+            <div class="magazine-panel">
+              <h3>今年的心情底色</h3>
+              <div class="mood-cloud" id="moodCloud"></div>
+            </div>
+          </div>
+
+          <div class="magazine-panel">
+            <h3>年度珍藏片段</h3>
+            <div class="highlights-list" id="highlightsList"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Fixed frosted iOS bottom tab bar -->
+  <nav class="mobile-tab-bar" id="mobileTabBar" aria-label="底部导航">
+    <button type="button" class="active" data-page="diary">
+      <span class="tab-icon">✎</span>
+      <span>日记</span>
+    </button>
+    <button type="button" data-page="calendar">
+      <span class="tab-icon">▦</span>
+      <span>日历</span>
+    </button>
+    <button type="button" data-page="archive">
+      <span class="tab-icon">☰</span>
+      <span>全部</span>
+    </button>
+    <button type="button" data-page="summary">
+      <span class="tab-icon">✦</span>
+      <span>年度特刊</span>
+    </button>
+  </nav>
+
+  <!-- Editor Modal -->
+  <div class="overlay" id="editorOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <h2 id="modalTitle">写下一段日常</h2>
+        <button type="button" class="icon-close" id="closeModalBtn" aria-label="关闭">×</button>
+      </div>
+
+      <div class="editor-grid">
+        <div class="editor-form">
+          <div class="field">
+            <label for="entryTitle">标题（可选）</label>
+            <input id="entryTitle" type="text" maxlength="40" placeholder="给这一天起个小标题">
+          </div>
+
+          <div class="field">
+            <label for="entryContent">记录内容</label>
+            <textarea id="entryContent" placeholder="今天发生了什么？支持换行分段，短句会自动放大居中排得更像明信片。"></textarea>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="entryDate">日期</label>
+              <input id="entryDate" type="date">
+            </div>
+            <div class="field">
+              <label for="entryTime">时间</label>
+              <input id="entryTime" type="time">
+            </div>
+          </div>
+
+          <div class="field">
+            <label>选择陪伴小动物</label>
+            <div class="animal-picker" id="animalPicker"></div>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="entryMood">心情</label>
+              <select id="entryMood">
+                <option value="">不标记</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="entryWeather">天气</label>
+              <select id="entryWeather">
+                <option value="">不标记</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="entryStyle">卡片样式</label>
+              <select id="entryStyle"></select>
+            </div>
+            <div class="field">
+              <label for="entryPhotoLayout">照片拼图布局</label>
+              <select id="entryPhotoLayout"></select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="entryPhotos">添加照片（可多选，自动压缩保存）</label>
+            <input id="entryPhotos" type="file" accept="image/*" multiple>
+            <div class="photo-manage-strip" id="photoManageStrip"></div>
+          </div>
+
+          <div class="field">
+            <label>手账贴纸（最多选 4 张）</label>
+            <div class="sticker-picker" id="stickerPicker"></div>
+          </div>
+        </div>
+
+        <div class="editor-preview-col" id="editorPreviewCol">
+          <div class="preview-header-row">
+            <div class="preview-label">实时排版预览（导出 PNG 所见即所得）</div>
+            <button type="button" class="toggle-preview-btn" id="togglePreviewBtn">收起预览</button>
+          </div>
+          <div class="live-preview-stage" id="livePreview"></div>
+        </div>
+      </div>
+
+      <div class="modal-foot">
+        <button type="button" class="secondary-btn" id="cancelBtn">取消</button>
+        <button type="button" class="primary-btn" id="saveBtn">保存记录</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Export Preview & iPhone Save-to-Photos Modal -->
+  <div class="overlay" id="exportPreviewOverlay" role="dialog" aria-modal="true" aria-labelledby="exportPreviewTitle">
+    <div class="modal export-modal">
+      <div class="modal-head">
+        <h2 id="exportPreviewTitle">高清导出预览</h2>
+        <button type="button" class="icon-close" id="closeExportModalBtn" aria-label="关闭">×</button>
+      </div>
+      <div class="export-preview-stage">
+        <img id="exportPreviewImg" alt="高清导出预览">
+      </div>
+      <p class="export-hint" id="exportPreviewHint">
+        iPhone / iPad：点击下方「保存到相册 / 分享」，或直接长按图片选择「存储到“照片”」。
+      </p>
+      <div class="modal-foot">
+        <button type="button" class="secondary-btn" id="exportDownloadBtn">下载 PNG 文件</button>
+        <button type="button" class="primary-btn" id="exportShareBtn">保存到相册 / 分享</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Tools / Backup / iOS Install Guide Modal -->
+  <div class="overlay" id="toolsOverlay" role="dialog" aria-modal="true" aria-labelledby="toolsTitle">
+    <div class="modal tools-modal">
+      <div class="modal-head">
+        <h2 id="toolsTitle">备份与 iPhone 使用指南</h2>
+        <button type="button" class="icon-close" id="closeToolsModalBtn" aria-label="关闭">×</button>
+      </div>
+
+      <div class="tools-actions">
+        <button type="button" class="primary-btn" id="mobileExportBackupBtn">导出 JSON 备份</button>
+        <button type="button" class="secondary-btn" id="mobileImportBackupBtn">导入 JSON 备份</button>
+      </div>
+
+      <div class="ios-guide-card" id="iosInstallGuide">
+        <h3>📱 添加到 iPhone / iPad 主屏幕（全屏离线使用）</h3>
+        <ol>
+          <li>用 <strong>Safari 浏览器</strong>打开本页面。</li>
+          <li>点击底部工具栏的 <strong>「分享」图标</strong>（方框向上箭头）。</li>
+          <li>向下滑动选择 <strong>「添加到主屏幕」</strong>，即可像原生 App 一样全屏打开。</li>
+        </ol>
+        <h3>💻 没有 Mac 也能装原生 App</h3>
+        <p class="muted">
+          项目已附带 <code>little_days_ios_swiftpm.zip</code>：解压出 <code>LittleDays.swiftpm</code> 后，可直接用 iPad 的 <strong>Swift Playgrounds</strong> 打开运行！
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/animals.js"></script>
+  <script src="js/decorations.js"></script>
+  <script src="js/layout-engine.js"></script>
+  <script src="js/exporter.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

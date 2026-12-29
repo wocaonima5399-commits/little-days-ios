@@ -1,0 +1,5039 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="小日子">
+  <meta name="theme-color" content="#fffcf3">
+  <meta name="format-detection" content="telephone=no">
+  <title>little days · 小动物日记手账 V4</title>
+  <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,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">
+  <style>
+:root {
+  --desk: #f4eee2;
+  --paper: #fffdf7;
+  --paper-soft: #faf5e8;
+  --ink: #3d3027;
+  --muted: #8f8270;
+  --line: #e7dcc8;
+  --accent: #cf964d;
+  --accent-dark: #43352b;
+  --danger: #b5483a;
+  --shadow: 0 10px 28px rgba(72, 54, 30, 0.08);
+  --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-serif: "Songti SC", "STSong", "Noto Serif SC", Georgia, serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background:
+    radial-gradient(circle at 12% 10%, rgba(255, 250, 238, 0.8), transparent 40%),
+    radial-gradient(circle at 90% 90%, rgba(232, 219, 196, 0.55), transparent 42%),
+    var(--desk);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  min-height: 100vh;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: 0;
+  background: transparent;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+/* App Shell */
+.app-shell {
+  max-width: 1220px;
+  min-height: 100vh;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 276px 1fr;
+  background: var(--paper);
+  box-shadow: 0 0 48px rgba(80, 58, 30, 0.09);
+}
+
+/* Sidebar */
+.sidebar {
+  padding: 26px 18px 22px;
+  background: #fffcf3;
+  border-right: 1px solid var(--line);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.brand {
+  font-family: Georgia, serif;
+  font-size: 27px;
+  letter-spacing: 0.6px;
+  color: var(--ink);
+  padding: 2px 8px 6px;
+}
+
+.brand small {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 10.5px;
+  letter-spacing: 2.2px;
+  color: var(--muted);
+  margin-top: 4px;
+}
+
+.profile-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: var(--paper-soft);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+}
+
+.profile-avatar {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+}
+
+.profile-avatar svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.profile-meta strong {
+  display: block;
+  font-size: 15px;
+}
+
+.profile-meta small {
+  display: block;
+  font-size: 11.5px;
+  color: var(--muted);
+  margin-top: 2px;
+  line-height: 1.35;
+}
+
+.nav {
+  display: grid;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.nav button {
+  text-align: left;
+  padding: 11px 14px;
+  border-radius: 12px;
+  color: #6f6457;
+  font-weight: 500;
+  transition: background 0.16s, color 0.16s;
+}
+
+.nav button:hover,
+.nav button.active {
+  background: #fff0be;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.side-title {
+  font-size: 11px;
+  color: #a99d88;
+  letter-spacing: 1.6px;
+  margin: 12px 10px 2px;
+}
+
+.animal-list {
+  display: grid;
+  gap: 4px;
+}
+
+.animal-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 10px;
+  border-radius: 12px;
+  color: var(--ink);
+  text-align: left;
+  transition: background 0.15s;
+}
+
+.animal-item:hover,
+.animal-item.selected {
+  background: #f5eedf;
+}
+
+.animal-item.selected {
+  box-shadow: inset 0 0 0 1px #dfd0b4;
+}
+
+.animal-item .badge {
+  width: 30px;
+  height: 30px;
+  flex-shrink: 0;
+}
+
+.animal-item .badge svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.animal-item .meta {
+  min-width: 0;
+}
+
+.animal-item .meta strong {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.animal-item .meta small {
+  display: block;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.side-footer {
+  margin-top: auto;
+  padding-top: 14px;
+  border-top: 1px dashed var(--line);
+  display: grid;
+  gap: 7px;
+}
+
+.ghost-btn {
+  padding: 9px 12px;
+  border-radius: 11px;
+  background: #f6efe1;
+  color: #6b5e4d;
+  font-size: 12.5px;
+  font-weight: 500;
+  transition: background 0.15s;
+}
+
+.ghost-btn:hover {
+  background: #ede2cc;
+}
+
+/* Main */
+.main {
+  padding: 28px clamp(18px, 3.6vw, 44px) 52px;
+  min-width: 0;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.top-bar h1 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 600;
+  font-family: var(--font-serif);
+}
+
+.top-bar p {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.primary-btn {
+  background: var(--accent-dark);
+  color: #fffdf5;
+  padding: 11px 20px;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 13.5px;
+  box-shadow: 0 5px 14px rgba(55, 40, 26, 0.16);
+  transition: transform 0.12s, background 0.15s;
+  white-space: nowrap;
+}
+
+.primary-btn:hover {
+  background: #2f241c;
+  transform: translateY(-1px);
+}
+
+.secondary-btn {
+  background: #efe7d8;
+  color: #5c4e3e;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-weight: 500;
+  font-size: 13.5px;
+}
+
+.secondary-btn:hover {
+  background: #e5dac4;
+}
+
+.demo-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: #fff5d6;
+  border: 1px dashed #e1c587;
+  color: #6b5638;
+  padding: 10px 14px;
+  border-radius: 14px;
+  font-size: 12.5px;
+  margin-bottom: 18px;
+}
+
+.demo-banner-actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.demo-banner-actions button {
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: #f2e1b3;
+  color: #5e492e;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.section-toolbar {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin: 18px 0 14px;
+}
+
+.section-toolbar h2 {
+  margin: 0;
+  font-size: 18px;
+  font-family: var(--font-serif);
+}
+
+.muted {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* Calendar */
+.calendar-card {
+  background: #fff8de;
+  border: 1px solid #ebdec0;
+  border-radius: 22px;
+  padding: 16px 18px;
+  box-shadow: 0 5px 18px rgba(105, 82, 42, 0.05);
+}
+
+.cal-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.cal-head strong {
+  font-size: 15.5px;
+  margin-right: auto;
+}
+
+.cal-head button {
+  background: #fffdf5;
+  border: 1px solid #e7d9b8;
+  color: #6c5d49;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  font-size: 18px;
+  line-height: 1;
+}
+
+.cal-head button.today-pill {
+  width: auto;
+  padding: 0 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.month-stats {
+  font-size: 12.5px;
+  color: var(--muted);
+  margin-right: 8px;
+}
+
+.cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 6px;
+  text-align: center;
+}
+
+.day-name {
+  font-size: 11px;
+  color: #a69982;
+  padding: 4px 0;
+}
+
+.day-cell {
+  background: rgba(255, 255, 255, 0.52);
+  border-radius: 13px;
+  min-height: 50px;
+  padding: 5px 3px 4px;
+  color: #776a59;
+  font-size: 12.5px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 2px;
+  position: relative;
+  transition: background 0.14s, transform 0.12s;
+}
+
+.day-cell:hover {
+  background: #fff2c2;
+}
+
+.day-cell.has {
+  background: #fff0b8;
+  color: #4b3d2f;
+  font-weight: 600;
+}
+
+.day-cell.chosen {
+  outline: 2px solid #d49d4f;
+  background: #ffe8a3;
+}
+
+.day-cell .day-badge {
+  width: 22px;
+  height: 22px;
+}
+
+.day-cell .day-badge svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.day-cell .day-count {
+  position: absolute;
+  top: 4px;
+  right: 5px;
+  font-size: 9.5px;
+  background: #d4984a;
+  color: #fff;
+  padding: 0 4px;
+  border-radius: 999px;
+  line-height: 14px;
+}
+
+.cal-grid.full .day-cell {
+  min-height: 82px;
+  padding: 8px 6px;
+  align-items: flex-start;
+}
+
+.cal-grid.full .day-cell .day-badge {
+  width: 32px;
+  height: 32px;
+  margin: 4px auto 0;
+}
+
+.cal-grid.full .day-cell .day-mood {
+  font-size: 10.5px;
+  color: #8a755c;
+  width: 100%;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Filter bar */
+.filter-bar {
+  display: grid;
+  grid-template-columns: 1.8fr repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.filter-bar input,
+.filter-bar select {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 12px;
+  background: #fffefa;
+  color: var(--ink);
+  font-size: 13px;
+}
+
+/* Diary Cards */
+.entries-list {
+  display: grid;
+  gap: 20px;
+}
+
+.diary-card {
+  position: relative;
+  background: var(--c-bg, #fffaf0);
+  color: var(--c-ink, #44352a);
+  border: 1.5px solid var(--c-border, #e6d4b3);
+  border-radius: 22px;
+  padding: 26px 26px 22px;
+  box-shadow: var(--shadow);
+  overflow: hidden;
+}
+
+.diary-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(120, 96, 68, 0.045) 1px, transparent 1px);
+  background-size: 16px 16px;
+  pointer-events: none;
+  opacity: 0.7;
+}
+
+.diary-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.diary-card.style-tsuki,
+.diary-card.style-dotted {
+  border-style: dashed;
+  border-width: 2px;
+}
+
+.diary-card.style-lined {
+  background:
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 30px,
+      rgba(170, 165, 194, 0.28) 31px,
+      transparent 32px
+    ),
+    #fffefa;
+}
+
+.diary-card.style-blueprint {
+  background:
+    linear-gradient(rgba(126, 164, 186, 0.14) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(126, 164, 186, 0.14) 1px, transparent 1px),
+    #eef5f8;
+  background-size: 24px 24px;
+  border-radius: 8px;
+}
+
+.diary-card.style-memo {
+  background: #fff8cf;
+  border-left: 9px solid var(--c-accent);
+  border-radius: 6px 20px 6px 20px;
+}
+
+.diary-card.style-polaroid {
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 22px 22px 34px;
+  box-shadow: 0 10px 26px rgba(55, 42, 26, 0.14);
+}
+
+.diary-card.style-postcard,
+.diary-card.style-ralph {
+  background: #fcf5f2;
+  border-radius: 10px;
+  border-width: 2px;
+  padding-top: 32px;
+  padding-bottom: 26px;
+}
+
+.diary-card.style-kaka {
+  padding-top: 32px;
+}
+
+.diary-card.style-louis {
+  background: #f2f7f9;
+}
+
+.diary-card.style-master {
+  background: #faf7f0;
+}
+
+/* Card decorations */
+.deco-tape {
+  position: absolute !important;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-2deg);
+  width: 112px;
+  height: 22px;
+  background: repeating-linear-gradient(
+    -55deg,
+    var(--c-tape, #f3d8a3) 0,
+    var(--c-tape, #f3d8a3) 8px,
+    var(--c-tape-stripe, #e4bc75) 8px,
+    var(--c-tape-stripe, #e4bc75) 12px
+  );
+  opacity: 0.78;
+  border-radius: 2px;
+  pointer-events: none;
+  z-index: 3 !important;
+}
+
+.style-liangliang .deco-tape {
+  left: 44px;
+  transform: rotate(-8deg);
+  width: 96px;
+}
+
+.deco-tape-right {
+  top: auto;
+  bottom: -6px;
+  left: auto;
+  right: 48px;
+  transform: rotate(-6deg);
+  width: 86px;
+}
+
+.deco-airmail-top {
+  position: absolute !important;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 10px;
+  background: repeating-linear-gradient(
+    -45deg,
+    #c86256 0,
+    #c86256 12px,
+    #faf3ef 12px,
+    #faf3ef 22px,
+    #557fa1 22px,
+    #557fa1 34px,
+    #faf3ef 34px,
+    #faf3ef 44px
+  );
+  opacity: 0.85;
+  z-index: 2 !important;
+}
+
+.deco-postmark {
+  position: absolute !important;
+  top: 22px;
+  right: 22px;
+  width: 66px;
+  height: 66px;
+  border-radius: 50%;
+  border: 2px solid var(--c-stamp, #4f7c96);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 9px;
+  color: var(--c-stamp, #4f7c96);
+  opacity: 0.52;
+  transform: rotate(-10deg);
+  pointer-events: none;
+  z-index: 2 !important;
+}
+
+.deco-postmark strong {
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.deco-stamp-box {
+  position: absolute !important;
+  top: 18px;
+  right: 18px;
+  width: 58px;
+  height: 66px;
+  border: 2px dashed var(--c-accent);
+  background: #fffaf3;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: var(--c-accent);
+  pointer-events: none;
+  z-index: 2 !important;
+}
+
+.deco-stamp-box small {
+  font-size: 8.5px;
+  letter-spacing: 0.8px;
+}
+
+.deco-stamp-box b {
+  font-family: Georgia, serif;
+  font-size: 12px;
+  margin-top: 2px;
+}
+
+.deco-seal {
+  position: absolute !important;
+  top: 20px;
+  right: 22px;
+  width: 44px;
+  height: 44px;
+  border-radius: 6px;
+  background: #b5483a;
+  color: #fff8ee;
+  border: 2px solid rgba(255, 248, 238, 0.65);
+  box-shadow: inset 0 0 0 2px #b5483a;
+  display: grid;
+  place-items: center;
+  font-family: var(--font-serif);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.05;
+  text-align: center;
+  padding: 2px;
+  opacity: 0.86;
+  pointer-events: none;
+  z-index: 2 !important;
+}
+
+.deco-ticket-tab {
+  position: absolute !important;
+  top: 0;
+  left: 24px;
+  padding: 4px 14px;
+  background: var(--c-accent);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  border-radius: 0 0 12px 12px;
+  z-index: 2 !important;
+}
+
+.deco-window-frame {
+  position: absolute !important;
+  inset: 9px;
+  border: 1px solid var(--c-border);
+  border-radius: 15px;
+  pointer-events: none;
+  z-index: 0 !important;
+}
+
+.deco-corner-motif {
+  position: absolute !important;
+  top: 10px;
+  right: 12px;
+  width: 68px;
+  height: 68px;
+  opacity: 0.34;
+  pointer-events: none;
+  z-index: 0 !important;
+}
+
+.deco-corner-motif svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Card content */
+.entry-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(140, 118, 88, 0.16);
+  padding-right: 68px;
+}
+
+.entry-meta {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: var(--c-muted);
+  font-size: 12.5px;
+}
+
+.meta-pill {
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: var(--c-soft);
+  color: var(--c-ink);
+  font-size: 11.5px;
+  font-weight: 500;
+}
+
+.meta-pill.mood {
+  border: 1px solid var(--c-border);
+}
+
+.entry-author {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--c-muted);
+}
+
+.author-badge {
+  width: 24px;
+  height: 24px;
+  display: inline-block;
+}
+
+.author-badge svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.entry-body {
+  padding-right: 88px;
+}
+
+.entry-title {
+  margin: 0 0 8px;
+  font-family: var(--font-serif);
+  font-size: 19px;
+  font-weight: 700;
+  color: var(--c-ink);
+}
+
+.entry-text {
+  font-family: var(--font-serif);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  color: var(--c-ink);
+  line-height: 1.85;
+}
+
+.entry-text.tier-short {
+  font-size: 19px;
+  line-height: 1.9;
+}
+
+.entry-text.tier-medium {
+  font-size: 16.5px;
+}
+
+.entry-text.tier-long {
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.entry-text.is-placeholder {
+  color: var(--c-muted);
+  opacity: 0.7;
+}
+
+/* Photo collage layouts */
+.photo-collage {
+  margin-top: 14px;
+  display: grid;
+  gap: 10px;
+}
+
+.collage-item {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #f0e8db;
+}
+
+.collage-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.photo-collage.layout-hero {
+  grid-template-columns: 1fr;
+  max-width: 440px;
+}
+
+.photo-collage.layout-hero .collage-item {
+  height: 230px;
+  padding: 5px;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(45, 34, 22, 0.12);
+}
+
+.photo-collage.layout-hero .collage-item img {
+  border-radius: 8px;
+}
+
+.photo-collage.layout-dual,
+.photo-collage.layout-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 460px;
+}
+
+.photo-collage.layout-dual .collage-item,
+.photo-collage.layout-grid .collage-item {
+  height: 160px;
+}
+
+.photo-collage.layout-magazine {
+  grid-template-columns: 1.35fr 1fr;
+  grid-template-rows: 112px 112px;
+  max-width: 480px;
+}
+
+.photo-collage.layout-magazine .collage-item:first-child {
+  grid-row: 1 / span 2;
+}
+
+.photo-collage.layout-filmstrip {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 470px;
+  padding: 18px 10px;
+  background: #2b2522;
+  border-radius: 10px;
+  border-top: 4px dashed #f3ebe1;
+  border-bottom: 4px dashed #f3ebe1;
+}
+
+.photo-collage.layout-filmstrip .collage-item {
+  height: 132px;
+  border-radius: 4px;
+}
+
+.photo-collage.layout-polaroid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  max-width: 460px;
+  padding: 6px 2px;
+}
+
+.photo-collage.layout-polaroid .collage-item {
+  height: 185px;
+  background: #fff;
+  padding: 7px 7px 26px;
+  border-radius: 4px;
+  box-shadow: 0 6px 14px rgba(50, 36, 22, 0.16);
+}
+
+.photo-collage.layout-polaroid .collage-item img {
+  border-radius: 2px;
+}
+
+.photo-collage.layout-polaroid .collage-item[data-tilt="0"] {
+  transform: rotate(-2deg);
+}
+
+.photo-collage.layout-polaroid .collage-item[data-tilt="1"] {
+  transform: rotate(1.8deg);
+}
+
+.photo-collage.layout-polaroid .collage-item[data-tilt="2"] {
+  transform: rotate(-1.2deg);
+}
+
+/* Stickers */
+.card-stickers {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.sticker-chip {
+  width: 34px;
+  height: 34px;
+  display: inline-block;
+  filter: drop-shadow(0 2px 3px rgba(50, 38, 26, 0.14));
+}
+
+.sticker-chip svg {
+  width: 100%;
+  height: 100%;
+}
+
+.entry-foot {
+  margin-top: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding-right: 92px;
+}
+
+.style-caption {
+  font-size: 11px;
+  color: var(--c-muted);
+  opacity: 0.85;
+}
+
+.entry-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.entry-actions button {
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--c-soft);
+  color: var(--c-ink);
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.entry-actions button:hover {
+  filter: brightness(0.95);
+}
+
+.entry-actions button.danger {
+  color: var(--danger);
+}
+
+.entry-portrait {
+  position: absolute !important;
+  right: 12px;
+  bottom: 8px;
+  width: 96px;
+  height: 96px;
+  pointer-events: none;
+  z-index: 2 !important;
+}
+
+.entry-portrait svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.diary-card.is-preview .entry-body {
+  padding-right: 68px;
+}
+
+.diary-card.is-preview .entry-portrait {
+  width: 78px;
+  height: 78px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 50px 20px;
+  color: var(--muted);
+  background: #fffcf3;
+  border: 1px dashed var(--line);
+  border-radius: 20px;
+}
+
+.empty-state .empty-avatar {
+  width: 82px;
+  height: 82px;
+  margin: 0 auto 10px;
+}
+
+.empty-state .empty-avatar svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Annual Summary Magazine */
+.summary-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.year-picker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13.5px;
+  color: var(--muted);
+}
+
+.year-picker select {
+  padding: 8px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: #fffefa;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.summary-actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.magazine-sheet {
+  background: #fffdf6;
+  border: 1.5px solid #e1d3b8;
+  border-radius: 26px;
+  padding: 30px;
+  box-shadow: var(--shadow);
+  display: grid;
+  gap: 22px;
+}
+
+.magazine-masthead {
+  text-align: center;
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--line);
+}
+
+.mag-eyebrow {
+  font-size: 11px;
+  letter-spacing: 2.2px;
+  color: var(--muted);
+}
+
+.magazine-masthead h2 {
+  font-family: var(--font-serif);
+  font-size: 32px;
+  margin: 8px 0 6px;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.stat-card {
+  background: #fbf4e4;
+  border: 1px solid #eadbc0;
+  border-radius: 18px;
+  padding: 16px;
+}
+
+.stat-card strong {
+  display: block;
+  font-family: Georgia, serif;
+  font-size: 28px;
+  color: var(--ink);
+}
+
+.stat-card span {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.stat-card.highlight {
+  background: #fff4d6;
+}
+
+.top-animal-stat {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.top-animal-stat #topAnimalBadge {
+  width: 34px;
+  height: 34px;
+  display: inline-block;
+}
+
+.top-animal-stat #topAnimalBadge svg {
+  width: 100%;
+  height: 100%;
+}
+
+.magazine-panel {
+  background: #fcf8ee;
+  border: 1px solid #ece1cb;
+  border-radius: 18px;
+  padding: 18px;
+}
+
+.magazine-panel h3 {
+  margin: 0 0 14px;
+  font-size: 16px;
+  font-family: var(--font-serif);
+}
+
+.month-chart {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 8px;
+  align-items: end;
+  height: 138px;
+  padding-top: 16px;
+}
+
+.month-bar-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  height: 100%;
+  gap: 5px;
+}
+
+.month-bar-count {
+  font-size: 10.5px;
+  color: var(--muted);
+}
+
+.month-bar-track {
+  width: 100%;
+  max-width: 26px;
+  height: 82px;
+  background: #efe6d4;
+  border-radius: 999px;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.month-bar-fill {
+  width: 100%;
+  border-radius: 999px;
+  background: var(--accent);
+  min-height: 4px;
+}
+
+.month-bar-label {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.magazine-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.companion-list {
+  display: grid;
+  gap: 10px;
+}
+
+.companion-row {
+  display: grid;
+  grid-template-columns: 32px 62px 1fr 44px;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.companion-row .mini-badge {
+  width: 30px;
+  height: 30px;
+}
+
+.companion-row .mini-badge svg {
+  width: 100%;
+  height: 100%;
+}
+
+.companion-bar {
+  height: 10px;
+  border-radius: 999px;
+  background: #ede3cf;
+  overflow: hidden;
+}
+
+.companion-bar i {
+  display: block;
+  height: 100%;
+  border-radius: 999px;
+}
+
+.mood-cloud {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.mood-tag {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #f2e5cb;
+  color: #5a4636;
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+.highlights-list {
+  display: grid;
+  gap: 10px;
+}
+
+.highlight-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: #fffdf8;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+}
+
+.highlight-item .mini-badge {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+}
+
+.highlight-item .mini-badge svg {
+  width: 100%;
+  height: 100%;
+}
+
+.highlight-item .hl-body {
+  min-width: 0;
+  flex: 1;
+}
+
+.highlight-item .hl-meta {
+  font-size: 11.5px;
+  color: var(--muted);
+  margin-bottom: 3px;
+}
+
+.highlight-item .hl-text {
+  font-family: var(--font-serif);
+  font-size: 14px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.highlight-item .hl-thumb {
+  width: 58px;
+  height: 52px;
+  border-radius: 10px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+/* Modal */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(34, 27, 20, 0.56);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  z-index: 40;
+}
+
+.overlay.show {
+  display: flex;
+}
+
+.modal {
+  background: var(--paper);
+  width: min(1020px, 100%);
+  max-height: 92vh;
+  overflow: auto;
+  border-radius: 26px;
+  padding: 24px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.24);
+}
+
+.modal-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.modal-head h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 22px;
+}
+
+.icon-close {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: #f0e8d8;
+  color: var(--ink);
+  font-size: 20px;
+  line-height: 1;
+}
+
+.editor-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 22px;
+  align-items: start;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.field label {
+  font-size: 12.5px;
+  color: #7c6f5e;
+  font-weight: 500;
+}
+
+.field input,
+.field textarea,
+.field select {
+  width: 100%;
+  border: 1px solid #e4d8c3;
+  border-radius: 12px;
+  background: #fffefa;
+  padding: 10px 12px;
+  color: var(--ink);
+  font-size: 13.5px;
+}
+
+.field textarea {
+  min-height: 112px;
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.row {
+  display: flex;
+  gap: 10px;
+}
+
+.row > * {
+  flex: 1;
+}
+
+.animal-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.animal-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: #fffefa;
+  font-size: 12.5px;
+  color: var(--ink);
+}
+
+.animal-chip.active {
+  background: #fff0be;
+  border-color: #d69d52;
+  font-weight: 600;
+}
+
+.animal-chip .chip-badge {
+  width: 22px;
+  height: 22px;
+}
+
+.animal-chip .chip-badge svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.photo-manage-strip {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.photo-thumb-card {
+  width: 78px;
+  background: #f5ede0;
+  border-radius: 10px;
+  padding: 4px;
+  display: grid;
+  gap: 4px;
+}
+
+.photo-thumb-card img {
+  width: 100%;
+  height: 58px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.photo-thumb-actions {
+  display: flex;
+  justify-content: space-between;
+}
+
+.photo-thumb-actions button {
+  padding: 1px 5px;
+  font-size: 11px;
+  border-radius: 6px;
+  background: #fffdf8;
+  color: #5a4c3e;
+}
+
+.sticker-picker {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.sticker-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #fffefa;
+  border: 1px solid var(--line);
+  padding: 5px;
+  transition: transform 0.12s, background 0.12s;
+}
+
+.sticker-btn svg {
+  width: 100%;
+  height: 100%;
+}
+
+.sticker-btn.active {
+  background: #fff0be;
+  border-color: #d49a4e;
+  transform: scale(1.06);
+}
+
+.editor-preview-col {
+  position: sticky;
+  top: 0;
+}
+
+.preview-label {
+  font-size: 12px;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+.modal-foot {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line);
+}
+
+/* Toast */
+.toast {
+  position: fixed;
+  left: 50%;
+  bottom: 26px;
+  transform: translateX(-50%) translateY(20px);
+  background: rgba(54, 42, 32, 0.92);
+  color: #fffdf5;
+  padding: 10px 18px;
+  border-radius: 999px;
+  font-size: 13px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s, transform 0.2s;
+  z-index: 60;
+}
+
+.toast.show {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+/* Responsive */
+.top-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.mobile-tools-btn {
+  display: none;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #f2e8d4;
+  color: var(--ink);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.mobile-animal-strip {
+  display: none;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 2px 2px 10px;
+  margin-bottom: 10px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+}
+
+.mobile-animal-strip::-webkit-scrollbar {
+  display: none;
+}
+
+.mobile-tab-bar {
+  display: none;
+}
+
+.preview-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.preview-header-row .preview-label {
+  margin-bottom: 0;
+}
+
+.toggle-preview-btn {
+  display: none;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: #f2e8d4;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.editor-preview-col.preview-collapsed .live-preview-stage {
+  display: none;
+}
+
+.export-modal {
+  width: min(680px, 100%);
+}
+
+.export-preview-stage {
+  background: #f3ece0;
+  border: 1px dashed var(--line);
+  border-radius: 18px;
+  padding: 12px;
+  max-height: 60vh;
+  overflow: auto;
+  text-align: center;
+  -webkit-overflow-scrolling: touch;
+}
+
+.export-preview-stage img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(55, 42, 26, 0.14);
+  -webkit-touch-callout: default;
+  user-select: auto;
+}
+
+.export-hint {
+  margin: 12px 0 0;
+  font-size: 12.5px;
+  color: var(--muted);
+  text-align: center;
+  line-height: 1.5;
+}
+
+.tools-modal {
+  width: min(500px, 100%);
+}
+
+.tools-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.ios-guide-card {
+  background: #fbf5e7;
+  border: 1px solid #eadbc0;
+  border-radius: 18px;
+  padding: 16px;
+}
+
+.ios-guide-card h3 {
+  margin: 0 0 8px;
+  font-size: 14.5px;
+}
+
+.ios-guide-card h3 + p,
+.ios-guide-card ol {
+  margin: 0 0 12px;
+  font-size: 13px;
+  line-height: 1.65;
+  color: #5d4f40;
+}
+
+.ios-guide-card ol {
+  padding-left: 20px;
+}
+
+.ios-guide-card code {
+  background: #efe5d1;
+  padding: 1px 5px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+@media (max-width: 960px) {
+  .editor-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .magazine-two-col {
+    grid-template-columns: 1fr;
+  }
+
+  .filter-bar {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 820px) {
+  html,
+  body {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  .app-shell {
+    display: block;
+    min-height: 100dvh;
+  }
+
+  .sidebar {
+    display: none;
+  }
+
+  .main {
+    padding: calc(16px + env(safe-area-inset-top)) 14px calc(90px + env(safe-area-inset-bottom));
+  }
+
+  .top-bar {
+    margin-bottom: 12px;
+  }
+
+  .top-bar h1 {
+    font-size: 22px;
+  }
+
+  .mobile-tools-btn {
+    display: inline-grid;
+    place-items: center;
+  }
+
+  .mobile-animal-strip {
+    display: flex;
+  }
+
+  .mobile-animal-strip .animal-chip {
+    flex-shrink: 0;
+  }
+
+  .mobile-tab-bar {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 8px 8px calc(8px + env(safe-area-inset-bottom));
+    background: rgba(255, 252, 243, 0.9);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-top: 1px solid var(--line);
+    z-index: 30;
+  }
+
+  .mobile-tab-bar button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    padding: 4px 2px;
+    border-radius: 12px;
+    color: #827565;
+    font-size: 11px;
+    font-weight: 500;
+  }
+
+  .mobile-tab-bar button .tab-icon {
+    font-size: 18px;
+    line-height: 1.1;
+  }
+
+  .mobile-tab-bar button.active {
+    color: var(--ink);
+    background: rgba(255, 232, 163, 0.55);
+    font-weight: 700;
+  }
+
+  /* Prevent iOS Safari auto-zoom on focus */
+  .field input,
+  .field textarea,
+  .field select,
+  .filter-bar input,
+  .filter-bar select,
+  .year-picker select {
+    font-size: 16px;
+  }
+
+  .toggle-preview-btn {
+    display: inline-block;
+  }
+
+  .overlay {
+    padding: 0;
+    align-items: flex-end;
+  }
+
+  .modal {
+    width: 100%;
+    height: 100dvh;
+    max-height: 100dvh;
+    border-radius: 0;
+    padding: calc(14px + env(safe-area-inset-top)) 16px calc(18px + env(safe-area-inset-bottom));
+  }
+
+  .export-modal,
+  .tools-modal {
+    height: auto;
+    max-height: 92dvh;
+    border-radius: 24px 24px 0 0;
+    padding: 18px 16px calc(20px + env(safe-area-inset-bottom));
+  }
+
+  .entry-body,
+  .entry-foot {
+    padding-right: 12px;
+  }
+
+  .entry-portrait {
+    width: 68px;
+    height: 68px;
+    right: 8px;
+    bottom: 6px;
+  }
+
+  .month-chart {
+    gap: 3px;
+  }
+
+  .filter-bar {
+    grid-template-columns: 1fr;
+  }
+
+  .toast {
+    bottom: calc(82px + env(safe-area-inset-bottom));
+  }
+}
+
+</style>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        little days
+        <small>MY TINY DIARY · V4</small>
+      </div>
+
+      <div class="profile-card">
+        <div class="profile-avatar" id="currentAvatar"></div>
+        <div class="profile-meta">
+          <strong id="currentName">Tsuki</strong>
+          <small id="currentTagline">慢悠悠喝茶，把月光藏进口袋</small>
+        </div>
+      </div>
+
+      <nav class="nav" aria-label="主导航">
+        <button type="button" class="active" data-page="diary">✎ 日记</button>
+        <button type="button" data-page="calendar">▦ 日历</button>
+        <button type="button" data-page="archive">☰ 全部</button>
+        <button type="button" data-page="summary">✦ 年度特刊</button>
+      </nav>
+
+      <div class="side-title">MY LITTLE ANIMALS</div>
+      <div class="animal-list" id="animals"></div>
+
+      <div class="side-footer">
+        <button type="button" class="ghost-btn" id="exportBackupBtn">导出 JSON 备份</button>
+        <button type="button" class="ghost-btn" id="importBackupBtn">导入 JSON 备份</button>
+        <input type="file" id="importBackupInput" accept="application/json,.json" hidden>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="top-bar">
+        <div>
+          <h1 id="pageTitle">今天的记录</h1>
+          <p id="subtitle">每一段日常，都值得被认真收藏。</p>
+        </div>
+        <div class="top-actions">
+          <button type="button" class="mobile-tools-btn" id="mobileToolsBtn" aria-label="备份与安装指南">⋯</button>
+          <button type="button" class="primary-btn" id="newEntryBtn">＋ 写日记</button>
+        </div>
+      </header>
+
+      <div class="mobile-animal-strip" id="mobileAnimalStrip" aria-label="切换陪伴小动物"></div>
+
+      <div class="demo-banner" id="demoBanner" hidden>
+        <span>当前包含 4 篇示例手账，方便预览不同小动物的专属自动排版与装饰。</span>
+        <div class="demo-banner-actions">
+          <button type="button" id="clearDemoBtn">清空示例</button>
+          <button type="button" id="dismissDemoBtn">知道了</button>
+        </div>
+      </div>
+
+      <!-- Page: Diary -->
+      <section id="diaryPage" class="page-section">
+        <div class="calendar-card compact">
+          <div class="cal-head">
+            <button type="button" id="prevMonthBtn" aria-label="上个月">‹</button>
+            <strong id="monthLabel"></strong>
+            <button type="button" id="todayBtn" class="today-pill">今天</button>
+            <button type="button" id="nextMonthBtn" aria-label="下个月">›</button>
+          </div>
+          <div class="cal-grid" id="calendarGrid"></div>
+        </div>
+
+        <div class="section-toolbar">
+          <h2 id="dateTitle">今日手账</h2>
+          <span class="muted" id="countLabel"></span>
+        </div>
+
+        <div class="entries-list" id="entries"></div>
+      </section>
+
+      <!-- Page: Full Calendar -->
+      <section id="calendarPage" class="page-section" hidden>
+        <div class="calendar-card full">
+          <div class="cal-head">
+            <button type="button" id="fullPrevMonthBtn" aria-label="上个月">‹</button>
+            <strong id="fullMonthLabel"></strong>
+            <span class="month-stats" id="fullMonthStats"></span>
+            <button type="button" id="fullNextMonthBtn" aria-label="下个月">›</button>
+          </div>
+          <div class="cal-grid full" id="fullCalendarGrid"></div>
+        </div>
+
+        <div class="section-toolbar">
+          <h2 id="fullDateTitle">选中日期</h2>
+          <span class="muted" id="fullCountLabel"></span>
+        </div>
+        <div class="entries-list" id="fullCalendarEntries"></div>
+      </section>
+
+      <!-- Page: All / Archive -->
+      <section id="archivePage" class="page-section" hidden>
+        <div class="filter-bar">
+          <input type="search" id="searchInput" placeholder="搜索标题、正文或心情……">
+          <select id="filterAnimal">
+            <option value="">全部小动物</option>
+          </select>
+          <select id="filterMood">
+            <option value="">全部心情</option>
+          </select>
+          <select id="filterStyle">
+            <option value="">全部卡片样式</option>
+          </select>
+        </div>
+        <div class="section-toolbar">
+          <h2>时间轴手账</h2>
+          <span class="muted" id="archiveCountLabel"></span>
+        </div>
+        <div class="entries-list" id="archiveEntries"></div>
+      </section>
+
+      <!-- Page: Annual Summary -->
+      <section id="summaryPage" class="page-section" hidden>
+        <div class="summary-toolbar">
+          <label class="year-picker">
+            选择年份
+            <select id="summaryYearSelect"></select>
+          </label>
+          <div class="summary-actions">
+            <button type="button" class="secondary-btn" id="exportSummaryTxtBtn">导出文本 TXT</button>
+            <button type="button" class="primary-btn" id="exportSummaryPngBtn">导出高清年度特刊 PNG</button>
+          </div>
+        </div>
+
+        <div class="magazine-sheet">
+          <div class="magazine-masthead">
+            <span class="mag-eyebrow">LITTLE DAYS · MY YEAR IN LITTLE MOMENTS</span>
+            <h2 id="summaryHeading">年度特刊</h2>
+            <p id="summarySubtitle" class="muted"></p>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-card"><strong id="daysCount">0</strong><span>记录天数</span></div>
+            <div class="stat-card"><strong id="wordsCount">0</strong><span>累计字数</span></div>
+            <div class="stat-card"><strong id="photosCount">0</strong><span>珍藏照片</span></div>
+            <div class="stat-card highlight">
+              <div class="top-animal-stat">
+                <span id="topAnimalBadge"></span>
+                <strong id="topAnimalName">Tsuki</strong>
+              </div>
+              <span>年度陪伴伙伴</span>
+            </div>
+          </div>
+
+          <div class="magazine-panel">
+            <h3>月度记录轨迹</h3>
+            <div class="month-chart" id="monthChart"></div>
+          </div>
+
+          <div class="magazine-two-col">
+            <div class="magazine-panel">
+              <h3>最常陪伴的小动物</h3>
+              <div class="companion-list" id="companionList"></div>
+            </div>
+            <div class="magazine-panel">
+              <h3>今年的心情底色</h3>
+              <div class="mood-cloud" id="moodCloud"></div>
+            </div>
+          </div>
+
+          <div class="magazine-panel">
+            <h3>年度珍藏片段</h3>
+            <div class="highlights-list" id="highlightsList"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Fixed frosted iOS bottom tab bar -->
+  <nav class="mobile-tab-bar" id="mobileTabBar" aria-label="底部导航">
+    <button type="button" class="active" data-page="diary">
+      <span class="tab-icon">✎</span>
+      <span>日记</span>
+    </button>
+    <button type="button" data-page="calendar">
+      <span class="tab-icon">▦</span>
+      <span>日历</span>
+    </button>
+    <button type="button" data-page="archive">
+      <span class="tab-icon">☰</span>
+      <span>全部</span>
+    </button>
+    <button type="button" data-page="summary">
+      <span class="tab-icon">✦</span>
+      <span>年度特刊</span>
+    </button>
+  </nav>
+
+  <!-- Editor Modal -->
+  <div class="overlay" id="editorOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <h2 id="modalTitle">写下一段日常</h2>
+        <button type="button" class="icon-close" id="closeModalBtn" aria-label="关闭">×</button>
+      </div>
+
+      <div class="editor-grid">
+        <div class="editor-form">
+          <div class="field">
+            <label for="entryTitle">标题（可选）</label>
+            <input id="entryTitle" type="text" maxlength="40" placeholder="给这一天起个小标题">
+          </div>
+
+          <div class="field">
+            <label for="entryContent">记录内容</label>
+            <textarea id="entryContent" placeholder="今天发生了什么？支持换行分段，短句会自动放大居中排得更像明信片。"></textarea>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="entryDate">日期</label>
+              <input id="entryDate" type="date">
+            </div>
+            <div class="field">
+              <label for="entryTime">时间</label>
+              <input id="entryTime" type="time">
+            </div>
+          </div>
+
+          <div class="field">
+            <label>选择陪伴小动物</label>
+            <div class="animal-picker" id="animalPicker"></div>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="entryMood">心情</label>
+              <select id="entryMood">
+                <option value="">不标记</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="entryWeather">天气</label>
+              <select id="entryWeather">
+                <option value="">不标记</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="row">
+            <div class="field">
+              <label for="entryStyle">卡片样式</label>
+              <select id="entryStyle"></select>
+            </div>
+            <div class="field">
+              <label for="entryPhotoLayout">照片拼图布局</label>
+              <select id="entryPhotoLayout"></select>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="entryPhotos">添加照片（可多选，自动压缩保存）</label>
+            <input id="entryPhotos" type="file" accept="image/*" multiple>
+            <div class="photo-manage-strip" id="photoManageStrip"></div>
+          </div>
+
+          <div class="field">
+            <label>手账贴纸（最多选 4 张）</label>
+            <div class="sticker-picker" id="stickerPicker"></div>
+          </div>
+        </div>
+
+        <div class="editor-preview-col" id="editorPreviewCol">
+          <div class="preview-header-row">
+            <div class="preview-label">实时排版预览（导出 PNG 所见即所得）</div>
+            <button type="button" class="toggle-preview-btn" id="togglePreviewBtn">收起预览</button>
+          </div>
+          <div class="live-preview-stage" id="livePreview"></div>
+        </div>
+      </div>
+
+      <div class="modal-foot">
+        <button type="button" class="secondary-btn" id="cancelBtn">取消</button>
+        <button type="button" class="primary-btn" id="saveBtn">保存记录</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Export Preview & iPhone Save-to-Photos Modal -->
+  <div class="overlay" id="exportPreviewOverlay" role="dialog" aria-modal="true" aria-labelledby="exportPreviewTitle">
+    <div class="modal export-modal">
+      <div class="modal-head">
+        <h2 id="exportPreviewTitle">高清导出预览</h2>
+        <button type="button" class="icon-close" id="closeExportModalBtn" aria-label="关闭">×</button>
+      </div>
+      <div class="export-preview-stage">
+        <img id="exportPreviewImg" alt="高清导出预览">
+      </div>
+      <p class="export-hint" id="exportPreviewHint">
+        iPhone / iPad：点击下方「保存到相册 / 分享」，或直接长按图片选择「存储到“照片”」。
+      </p>
+      <div class="modal-foot">
+        <button type="button" class="secondary-btn" id="exportDownloadBtn">下载 PNG 文件</button>
+        <button type="button" class="primary-btn" id="exportShareBtn">保存到相册 / 分享</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mobile Tools / Backup / iOS Install Guide Modal -->
+  <div class="overlay" id="toolsOverlay" role="dialog" aria-modal="true" aria-labelledby="toolsTitle">
+    <div class="modal tools-modal">
+      <div class="modal-head">
+        <h2 id="toolsTitle">备份与 iPhone 使用指南</h2>
+        <button type="button" class="icon-close" id="closeToolsModalBtn" aria-label="关闭">×</button>
+      </div>
+
+      <div class="tools-actions">
+        <button type="button" class="primary-btn" id="mobileExportBackupBtn">导出 JSON 备份</button>
+        <button type="button" class="secondary-btn" id="mobileImportBackupBtn">导入 JSON 备份</button>
+      </div>
+
+      <div class="ios-guide-card" id="iosInstallGuide">
+        <h3>📱 添加到 iPhone / iPad 主屏幕（全屏离线使用）</h3>
+        <ol>
+          <li>用 <strong>Safari 浏览器</strong>打开本页面。</li>
+          <li>点击底部工具栏的 <strong>「分享」图标</strong>（方框向上箭头）。</li>
+          <li>向下滑动选择 <strong>「添加到主屏幕」</strong>，即可像原生 App 一样全屏打开。</li>
+        </ol>
+        <h3>💻 没有 Mac 也能装原生 App</h3>
+        <p class="muted">
+          项目已附带 <code>little_days_ios_swiftpm.zip</code>：解压出 <code>LittleDays.swiftpm</code> 后，可直接用 iPad 的 <strong>Swift Playgrounds</strong> 打开运行！
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script>
+/* animals.js */
+(function (global) {
+  "use strict";
+
+  const ANIMALS = [
+    {
+      id: "tsuki",
+      name: "Tsuki",
+      species: "奶油白兔",
+      tagline: "慢悠悠喝茶，把月光藏进口袋",
+      signatureLabel: "奶油纸胶带 · 肉垫虚线框",
+      signatureLayout: "tsuki",
+      palette: {
+        bg: "#f7f0df",
+        cardBg: "#fffaf0",
+        cardBgAlt: "#fff4d9",
+        border: "#e6d4b3",
+        accent: "#d69d52",
+        softAccent: "#f6e3be",
+        ink: "#46372c",
+        muted: "#95836d",
+        stampColor: "#c88547",
+        tapeColor: "#f3d8a3",
+        tapeStripe: "#e4bc75"
+      },
+      portraitSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+        <ellipse cx="60" cy="107" rx="34" ry="7" fill="#eadbc2" opacity="0.7"/>
+        <ellipse cx="42" cy="30" rx="11" ry="26" transform="rotate(-14 42 30)" fill="#fffdf6" stroke="#6f5a47" stroke-width="2.6"/>
+        <ellipse cx="42" cy="31" rx="5.5" ry="16" transform="rotate(-14 42 31)" fill="#f3c5bc"/>
+        <ellipse cx="78" cy="30" rx="11" ry="26" transform="rotate(14 78 30)" fill="#fffdf6" stroke="#6f5a47" stroke-width="2.6"/>
+        <ellipse cx="78" cy="31" rx="5.5" ry="16" transform="rotate(14 78 31)" fill="#f3c5bc"/>
+        <path d="M31 99 C31 74 43 65 60 65 C77 65 89 74 89 99 Z" fill="#fffdf6" stroke="#6f5a47" stroke-width="2.6" stroke-linejoin="round"/>
+        <path d="M38 77 Q60 88 82 77 L85 88 Q60 99 35 88 Z" fill="#e5a66c" stroke="#6f5a47" stroke-width="2"/>
+        <path d="M72 82 L75 103 L66 105 L64 84 Z" fill="#e5a66c" stroke="#6f5a47" stroke-width="2" stroke-linejoin="round"/>
+        <ellipse cx="60" cy="61" rx="30" ry="24" fill="#fffdf6" stroke="#6f5a47" stroke-width="2.6"/>
+        <circle cx="48" cy="59" r="3" fill="#4e3d31"/>
+        <circle cx="72" cy="59" r="3" fill="#4e3d31"/>
+        <circle cx="49" cy="58" r="1" fill="#ffffff"/>
+        <circle cx="73" cy="58" r="1" fill="#ffffff"/>
+        <ellipse cx="41" cy="66" rx="5.5" ry="3.2" fill="#f6c4bc" opacity="0.75"/>
+        <ellipse cx="79" cy="66" rx="5.5" ry="3.2" fill="#f6c4bc" opacity="0.75"/>
+        <path d="M57 65 Q60 62 63 65 Q60 68 57 65 Z" fill="#d9918b"/>
+        <path d="M60 67 L60 70 M55 71 Q58 74 60 70 Q62 74 65 71" fill="none" stroke="#6f5a47" stroke-width="2" stroke-linecap="round"/>
+        <ellipse cx="38" cy="95" rx="7" ry="4.5" fill="#fffdf6" stroke="#6f5a47" stroke-width="2"/>
+        <ellipse cx="82" cy="95" rx="7" ry="4.5" fill="#fffdf6" stroke="#6f5a47" stroke-width="2"/>
+        <circle cx="98" cy="28" r="3" fill="#f0c766"/>
+        <path d="M21 38 L22.5 34 L24 38 L28 39.5 L24 41 L22.5 45 L21 41 L17 39.5 Z" fill="#efc66b"/>
+      </svg>`,
+      badgeSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+        <circle cx="24" cy="24" r="22" fill="#fff3cf" stroke="#e4c890" stroke-width="2"/>
+        <ellipse cx="17" cy="14" rx="4.2" ry="9" transform="rotate(-12 17 14)" fill="#fffdf7" stroke="#6f5a47" stroke-width="1.8"/>
+        <ellipse cx="17" cy="14.5" rx="2" ry="5.5" transform="rotate(-12 17 14.5)" fill="#f3c5bc"/>
+        <ellipse cx="31" cy="14" rx="4.2" ry="9" transform="rotate(12 31 14)" fill="#fffdf7" stroke="#6f5a47" stroke-width="1.8"/>
+        <ellipse cx="31" cy="14.5" rx="2" ry="5.5" transform="rotate(12 31 14.5)" fill="#f3c5bc"/>
+        <ellipse cx="24" cy="27" rx="12.5" ry="10.5" fill="#fffdf7" stroke="#6f5a47" stroke-width="1.8"/>
+        <circle cx="19.5" cy="26" r="1.5" fill="#4e3d31"/>
+        <circle cx="28.5" cy="26" r="1.5" fill="#4e3d31"/>
+        <ellipse cx="16" cy="29.2" rx="2.4" ry="1.4" fill="#f6c4bc" opacity="0.8"/>
+        <ellipse cx="32" cy="29.2" rx="2.4" ry="1.4" fill="#f6c4bc" opacity="0.8"/>
+        <path d="M22.5 29 Q24 31 25.5 29" fill="none" stroke="#6f5a47" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>`,
+      cornerMotifSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+        <path d="M36 14 A18 18 0 1 0 50 42 A14 14 0 1 1 36 14 Z" fill="#f0d592" opacity="0.8"/>
+        <circle cx="20" cy="40" r="3.5" fill="#e5be79" opacity="0.8"/>
+        <circle cx="15" cy="34" r="1.8" fill="#e5be79" opacity="0.8"/>
+        <circle cx="20" cy="31" r="1.8" fill="#e5be79" opacity="0.8"/>
+        <circle cx="25" cy="34" r="1.8" fill="#e5be79" opacity="0.8"/>
+      </svg>`
+    },
+    {
+      id: "亮亮",
+      name: "亮亮",
+      species: "暖阳柴犬",
+      tagline: "今天也适合晒太阳和散步",
+      signatureLabel: "暖杏手账 · 斜贴纸胶带",
+      signatureLayout: "liangliang",
+      palette: {
+        bg: "#f6ebdb",
+        cardBg: "#fff6ea",
+        cardBgAlt: "#fae9d2",
+        border: "#e5cba7",
+        accent: "#d9823c",
+        softAccent: "#f9dfc2",
+        ink: "#4b3526",
+        muted: "#9a7e64",
+        stampColor: "#c96f2e",
+        tapeColor: "#f7cfa0",
+        tapeStripe: "#e39c57"
+      },
+      portraitSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+        <ellipse cx="60" cy="107" rx="34" ry="7" fill="#e6d2ba" opacity="0.7"/>
+        <polygon points="33,50 28,22 50,37" fill="#e09a52" stroke="#66442d" stroke-width="2.6" stroke-linejoin="round"/>
+        <polygon points="35,45 32,29 45,39" fill="#f5d1a9"/>
+        <polygon points="87,50 92,22 70,37" fill="#e09a52" stroke="#66442d" stroke-width="2.6" stroke-linejoin="round"/>
+        <polygon points="85,45 88,29 75,39" fill="#f5d1a9"/>
+        <path d="M32 99 C32 74 44 66 60 66 C76 66 88 74 88 99 Z" fill="#e29f58" stroke="#66442d" stroke-width="2.6"/>
+        <ellipse cx="60" cy="91" rx="16" ry="11" fill="#fff5e6"/>
+        <path d="M39 76 Q60 85 81 76" fill="none" stroke="#c84c3c" stroke-width="6.5" stroke-linecap="round"/>
+        <circle cx="60" cy="84" r="5" fill="#f1c557" stroke="#66442d" stroke-width="1.8"/>
+        <ellipse cx="60" cy="58" rx="31" ry="25" fill="#e29f58" stroke="#66442d" stroke-width="2.6"/>
+        <path d="M33 62 Q47 54 60 61 Q73 54 87 62 Q86 81 60 82 Q34 81 33 62 Z" fill="#fff6e8"/>
+        <ellipse cx="47" cy="48" rx="4" ry="2.2" fill="#fff6e8" opacity="0.9"/>
+        <ellipse cx="73" cy="48" rx="4" ry="2.2" fill="#fff6e8" opacity="0.9"/>
+        <circle cx="48" cy="56" r="3.1" fill="#433022"/>
+        <circle cx="72" cy="56" r="3.1" fill="#433022"/>
+        <circle cx="49" cy="55" r="1.1" fill="#ffffff"/>
+        <circle cx="73" cy="55" r="1.1" fill="#ffffff"/>
+        <ellipse cx="60" cy="63" rx="4.5" ry="3.2" fill="#4b3526"/>
+        <path d="M60 66 L60 69 M53 70 Q57 75 60 69 Q63 75 67 70" fill="none" stroke="#66442d" stroke-width="2" stroke-linecap="round"/>
+        <ellipse cx="40" cy="65" rx="5.2" ry="2.8" fill="#f2a991" opacity="0.55"/>
+        <ellipse cx="80" cy="65" rx="5.2" ry="2.8" fill="#f2a991" opacity="0.55"/>
+        <circle cx="98" cy="24" r="6" fill="#f5c65b" opacity="0.9"/>
+      </svg>`,
+      badgeSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+        <circle cx="24" cy="24" r="22" fill="#fae6c8" stroke="#e4be8b" stroke-width="2"/>
+        <polygon points="14,22 12,11 20,17" fill="#e09a52" stroke="#66442d" stroke-width="1.6" stroke-linejoin="round"/>
+        <polygon points="34,22 36,11 28,17" fill="#e09a52" stroke="#66442d" stroke-width="1.6" stroke-linejoin="round"/>
+        <ellipse cx="24" cy="26" rx="12.5" ry="10.5" fill="#e29f58" stroke="#66442d" stroke-width="1.6"/>
+        <path d="M13 28 Q19 24 24 27 Q29 24 35 28 Q34 35.5 24 36 Q14 35.5 13 28 Z" fill="#fff6e8"/>
+        <circle cx="19.5" cy="25" r="1.5" fill="#433022"/>
+        <circle cx="28.5" cy="25" r="1.5" fill="#433022"/>
+        <ellipse cx="24" cy="28.2" rx="2" ry="1.4" fill="#4b3526"/>
+        <path d="M21.5 31 Q24 33.2 26.5 31" fill="none" stroke="#66442d" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>`,
+      cornerMotifSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+        <circle cx="42" cy="22" r="9" fill="#f3c563" opacity="0.8"/>
+        <line x1="42" y1="7" x2="42" y2="11" stroke="#e5a24a" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="42" y1="33" x2="42" y2="37" stroke="#e5a24a" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="27" y1="22" x2="31" y2="22" stroke="#e5a24a" stroke-width="2.5" stroke-linecap="round"/>
+        <line x1="53" y1="22" x2="57" y2="22" stroke="#e5a24a" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M14 48 C14 44 20 44 20 48 L34 48 C34 44 40 44 40 48 C40 52 34 52 34 52 L20 52 C20 52 14 52 14 48 Z" fill="#ebd6ba" stroke="#cfa97c" stroke-width="1.5"/>
+      </svg>`
+    },
+    {
+      id: "kaka",
+      name: "Kaka",
+      species: "抹茶小蛙",
+      tagline: "听着雨声发呆，也是一件正经事",
+      signatureLabel: "植物票券 · 绿意角标",
+      signatureLayout: "kaka",
+      palette: {
+        bg: "#e9f1e2",
+        cardBg: "#f3f8ee",
+        cardBgAlt: "#e6f0dc",
+        border: "#c2d4b4",
+        accent: "#5e8f54",
+        softAccent: "#d4e6c7",
+        ink: "#30412c",
+        muted: "#6f866a",
+        stampColor: "#4f7d47",
+        tapeColor: "#c8dfb8",
+        tapeStripe: "#9fc08b"
+      },
+      portraitSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+        <ellipse cx="60" cy="107" rx="34" ry="7" fill="#c7d8bc" opacity="0.75"/>
+        <circle cx="42" cy="40" r="12" fill="#9bc27c" stroke="#48613d" stroke-width="2.6"/>
+        <circle cx="78" cy="40" r="12" fill="#9bc27c" stroke="#48613d" stroke-width="2.6"/>
+        <circle cx="42" cy="40" r="5" fill="#32422b"/>
+        <circle cx="78" cy="40" r="5" fill="#32422b"/>
+        <circle cx="43.5" cy="38.5" r="1.8" fill="#ffffff"/>
+        <circle cx="79.5" cy="38.5" r="1.8" fill="#ffffff"/>
+        <path d="M32 99 C32 76 44 68 60 68 C76 68 88 76 88 99 Z" fill="#9bc27c" stroke="#48613d" stroke-width="2.6"/>
+        <ellipse cx="60" cy="91" rx="18" ry="12" fill="#eef4df"/>
+        <ellipse cx="60" cy="61" rx="33" ry="22" fill="#9bc27c" stroke="#48613d" stroke-width="2.6"/>
+        <ellipse cx="38" cy="63" rx="6" ry="3.5" fill="#efada4" opacity="0.7"/>
+        <ellipse cx="82" cy="63" rx="6" ry="3.5" fill="#efada4" opacity="0.7"/>
+        <path d="M46 65 Q60 74 74 65" fill="none" stroke="#48613d" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M56 39 Q62 24 72 28 Q67 39 56 39 Z" fill="#6d9d57" stroke="#48613d" stroke-width="2"/>
+        <circle cx="24" cy="34" r="3" fill="#9ec6d8"/>
+        <path d="M24 27 L27 33 A3 3 0 1 1 21 33 Z" fill="#9ec6d8"/>
+      </svg>`,
+      badgeSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+        <circle cx="24" cy="24" r="22" fill="#dfecd4" stroke="#b5cf9f" stroke-width="2"/>
+        <circle cx="17.5" cy="18.5" r="5" fill="#9bc27c" stroke="#48613d" stroke-width="1.6"/>
+        <circle cx="30.5" cy="18.5" r="5" fill="#9bc27c" stroke="#48613d" stroke-width="1.6"/>
+        <ellipse cx="24" cy="28" rx="13" ry="9.5" fill="#9bc27c" stroke="#48613d" stroke-width="1.6"/>
+        <circle cx="17.5" cy="18.5" r="2.1" fill="#32422b"/>
+        <circle cx="30.5" cy="18.5" r="2.1" fill="#32422b"/>
+        <ellipse cx="15" cy="29" rx="2.4" ry="1.4" fill="#efada4" opacity="0.75"/>
+        <ellipse cx="33" cy="29" rx="2.4" ry="1.4" fill="#efada4" opacity="0.75"/>
+        <path d="M19 30 Q24 34 29 30" fill="none" stroke="#48613d" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>`,
+      cornerMotifSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+        <circle cx="32" cy="22" r="7" fill="#98be7b" opacity="0.75"/>
+        <circle cx="22" cy="30" r="7" fill="#98be7b" opacity="0.75"/>
+        <circle cx="42" cy="30" r="7" fill="#98be7b" opacity="0.75"/>
+        <circle cx="32" cy="38" r="7" fill="#98be7b" opacity="0.75"/>
+        <path d="M32 36 Q32 48 40 56" fill="none" stroke="#6d9254" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>`
+    },
+    {
+      id: "迈尔斯",
+      name: "迈尔斯",
+      species: "森系小鹿",
+      tagline: "收集秋天的落叶和旧书页的香气",
+      signatureLabel: "牛皮信笺 · 齿边邮票框",
+      signatureLayout: "myles",
+      palette: {
+        bg: "#f1e8dc",
+        cardBg: "#f9f2e9",
+        cardBgAlt: "#efe2d2",
+        border: "#d5bca0",
+        accent: "#8f623d",
+        softAccent: "#e6d2bc",
+        ink: "#433126",
+        muted: "#8c725a",
+        stampColor: "#8c5732",
+        tapeColor: "#dfcab2",
+        tapeStripe: "#c4a382"
+      },
+      portraitSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+        <ellipse cx="60" cy="107" rx="34" ry="7" fill="#dbc9b3" opacity="0.75"/>
+        <path d="M46 39 L40 20 M40 29 L33 25 M43 24 L48 19" fill="none" stroke="#6e4d35" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M74 39 L80 20 M80 29 L87 25 M77 24 L72 19" fill="none" stroke="#6e4d35" stroke-width="3.2" stroke-linecap="round"/>
+        <ellipse cx="33" cy="48" rx="11" ry="6.5" transform="rotate(-24 33 48)" fill="#bc8d64" stroke="#5b3f2b" stroke-width="2.4"/>
+        <ellipse cx="87" cy="48" rx="11" ry="6.5" transform="rotate(24 87 48)" fill="#bc8d64" stroke="#5b3f2b" stroke-width="2.4"/>
+        <path d="M35 99 C35 76 46 68 60 68 C74 68 85 76 85 99 Z" fill="#bc8d64" stroke="#5b3f2b" stroke-width="2.5"/>
+        <path d="M38 78 Q60 88 82 78 L84 87 Q60 96 36 87 Z" fill="#6f8769" stroke="#475942" stroke-width="1.8"/>
+        <ellipse cx="60" cy="60" rx="28" ry="23" fill="#c7986f" stroke="#5b3f2b" stroke-width="2.5"/>
+        <circle cx="49" cy="47" r="2.2" fill="#f4dfc8"/>
+        <circle cx="71" cy="47" r="2.2" fill="#f4dfc8"/>
+        <circle cx="60" cy="43" r="2" fill="#f4dfc8"/>
+        <ellipse cx="60" cy="68" rx="13" ry="10" fill="#f4e6d5"/>
+        <circle cx="48" cy="58" r="2.8" fill="#3f2c20"/>
+        <circle cx="72" cy="58" r="2.8" fill="#3f2c20"/>
+        <circle cx="49" cy="57" r="1" fill="#ffffff"/>
+        <circle cx="73" cy="57" r="1" fill="#ffffff"/>
+        <ellipse cx="60" cy="65" rx="4.2" ry="2.8" fill="#523726"/>
+        <path d="M60 67.5 L60 70 M55 71 Q60 75 65 71" fill="none" stroke="#5b3f2b" stroke-width="1.9" stroke-linecap="round"/>
+      </svg>`,
+      badgeSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+        <circle cx="24" cy="24" r="22" fill="#efe1cf" stroke="#d2b596" stroke-width="2"/>
+        <path d="M18 17 L16 10 M16 14 L13 12" fill="none" stroke="#6e4d35" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M30 17 L32 10 M32 14 L35 12" fill="none" stroke="#6e4d35" stroke-width="1.8" stroke-linecap="round"/>
+        <ellipse cx="12" cy="23" rx="4.5" ry="2.6" transform="rotate(-22 12 23)" fill="#bc8d64" stroke="#5b3f2b" stroke-width="1.4"/>
+        <ellipse cx="36" cy="23" rx="4.5" ry="2.6" transform="rotate(22 36 23)" fill="#bc8d64" stroke="#5b3f2b" stroke-width="1.4"/>
+        <ellipse cx="24" cy="27" rx="11.5" ry="9.8" fill="#c7986f" stroke="#5b3f2b" stroke-width="1.6"/>
+        <ellipse cx="24" cy="30.5" rx="5.5" ry="4.2" fill="#f4e6d5"/>
+        <circle cx="19.5" cy="25.5" r="1.4" fill="#3f2c20"/>
+        <circle cx="28.5" cy="25.5" r="1.4" fill="#3f2c20"/>
+        <ellipse cx="24" cy="29.2" rx="1.8" ry="1.2" fill="#523726"/>
+      </svg>`,
+      cornerMotifSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+        <path d="M18 46 Q20 20 48 16 Q44 44 18 46 Z" fill="#c79563" opacity="0.7"/>
+        <path d="M16 48 Q32 32 48 16" fill="none" stroke="#8a5e36" stroke-width="1.8" stroke-linecap="round"/>
+        <circle cx="18" cy="22" r="2.2" fill="#b47e4f" opacity="0.7"/>
+        <circle cx="46" cy="44" r="2.2" fill="#b47e4f" opacity="0.7"/>
+      </svg>`
+    },
+    {
+      id: "路易",
+      name: "路易",
+      species: "冬日雪人",
+      tagline: "在安静的蓝白色清晨写一封信",
+      signatureLabel: "冬日信纸 · 双线窗框与雪花",
+      signatureLayout: "louis",
+      palette: {
+        bg: "#e7eff3",
+        cardBg: "#f2f7f9",
+        cardBgAlt: "#e4eef2",
+        border: "#b8cdd8",
+        accent: "#5b869e",
+        softAccent: "#d3e4ec",
+        ink: "#2d3f4a",
+        muted: "#6d8491",
+        stampColor: "#4f7c96",
+        tapeColor: "#c9dee8",
+        tapeStripe: "#96b9cb"
+      },
+      portraitSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+        <ellipse cx="60" cy="107" rx="34" ry="7" fill="#c6d8e2" opacity="0.8"/>
+        <ellipse cx="60" cy="87" rx="28" ry="20" fill="#ffffff" stroke="#5d7887" stroke-width="2.5"/>
+        <circle cx="60" cy="84" r="3" fill="#5d7887"/>
+        <circle cx="60" cy="94" r="3" fill="#5d7887"/>
+        <path d="M35 67 Q60 77 85 67 L84 76 Q60 85 36 76 Z" fill="#c7645c" stroke="#5d7887" stroke-width="1.8"/>
+        <path d="M71 73 L75 94 L66 96 L64 75 Z" fill="#c7645c" stroke="#5d7887" stroke-width="1.8"/>
+        <ellipse cx="60" cy="54" rx="23" ry="20" fill="#ffffff" stroke="#5d7887" stroke-width="2.5"/>
+        <path d="M40 42 Q60 22 80 42 Z" fill="#6d92a8" stroke="#486373" stroke-width="2.2" stroke-linejoin="round"/>
+        <rect x="37" y="40" width="46" height="8" rx="4" fill="#dfecf2" stroke="#486373" stroke-width="2"/>
+        <circle cx="60" cy="24" r="6" fill="#dfecf2" stroke="#486373" stroke-width="2"/>
+        <circle cx="51" cy="54" r="2.7" fill="#324652"/>
+        <circle cx="69" cy="54" r="2.7" fill="#324652"/>
+        <polygon points="60,57 74,60 60,63" fill="#e58c4e" stroke="#6f482b" stroke-width="1.5" stroke-linejoin="round"/>
+        <ellipse cx="44" cy="60" rx="4.5" ry="2.6" fill="#e6b8bc" opacity="0.65"/>
+        <ellipse cx="76" cy="60" rx="4.5" ry="2.6" fill="#e6b8bc" opacity="0.65"/>
+        <line x1="22" y1="30" x2="22" y2="42" stroke="#8fb3c6" stroke-width="2" stroke-linecap="round"/>
+        <line x1="16" y1="36" x2="28" y2="36" stroke="#8fb3c6" stroke-width="2" stroke-linecap="round"/>
+      </svg>`,
+      badgeSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+        <circle cx="24" cy="24" r="22" fill="#e2edf2" stroke="#b3cbd8" stroke-width="2"/>
+        <ellipse cx="24" cy="29" rx="11" ry="9.5" fill="#ffffff" stroke="#5d7887" stroke-width="1.6"/>
+        <path d="M14 21 Q24 11 34 21 Z" fill="#6d92a8" stroke="#486373" stroke-width="1.4" stroke-linejoin="round"/>
+        <rect x="13" y="20" width="22" height="4" rx="2" fill="#dfecf2" stroke="#486373" stroke-width="1.4"/>
+        <circle cx="24" cy="11.5" r="2.6" fill="#dfecf2" stroke="#486373" stroke-width="1.4"/>
+        <circle cx="20" cy="28" r="1.4" fill="#324652"/>
+        <circle cx="28" cy="28" r="1.4" fill="#324652"/>
+        <polygon points="24,29.5 30,31 24,32.5" fill="#e58c4e"/>
+      </svg>`,
+      cornerMotifSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+        <g stroke="#8db4c9" stroke-width="2" stroke-linecap="round" opacity="0.8">
+          <line x1="36" y1="12" x2="36" y2="44"/>
+          <line x1="20" y1="28" x2="52" y2="28"/>
+          <line x1="25" y1="17" x2="47" y2="39"/>
+          <line x1="47" y1="17" x2="25" y2="39"/>
+        </g>
+        <circle cx="18" cy="48" r="3" fill="#b4d0df" opacity="0.8"/>
+      </svg>`
+    },
+    {
+      id: "老师傅",
+      name: "老师傅",
+      species: "淡定熊猫",
+      tagline: "泡一壶好茶，慢一点也没关系",
+      signatureLabel: "宣纸留白 · 朱红印章与翠竹",
+      signatureLayout: "master",
+      palette: {
+        bg: "#efebe3",
+        cardBg: "#faf7f0",
+        cardBgAlt: "#f1ece1",
+        border: "#d8cfbe",
+        accent: "#b5483a",
+        softAccent: "#e6e0d4",
+        ink: "#322e2a",
+        muted: "#827a6e",
+        stampColor: "#b5483a",
+        tapeColor: "#ddd5c7",
+        tapeStripe: "#bdb3a1"
+      },
+      portraitSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+        <ellipse cx="60" cy="107" rx="34" ry="7" fill="#d9d1c2" opacity="0.75"/>
+        <circle cx="36" cy="37" r="10.5" fill="#3a3531"/>
+        <circle cx="84" cy="37" r="10.5" fill="#3a3531"/>
+        <path d="M32 99 C32 76 44 68 60 68 C76 68 88 76 88 99 Z" fill="#fffdf9" stroke="#3a3531" stroke-width="2.5"/>
+        <path d="M34 84 C34 72 44 68 60 68 C76 68 86 72 86 84 L80 86 C70 79 50 79 40 86 Z" fill="#3a3531"/>
+        <ellipse cx="60" cy="57" rx="30" ry="24" fill="#fffdf9" stroke="#3a3531" stroke-width="2.5"/>
+        <ellipse cx="46" cy="56" rx="8.5" ry="6.5" transform="rotate(-14 46 56)" fill="#3a3531"/>
+        <ellipse cx="74" cy="56" rx="8.5" ry="6.5" transform="rotate(14 74 56)" fill="#3a3531"/>
+        <line x1="42" y1="56" x2="50" y2="56" stroke="#fffdf9" stroke-width="2.2" stroke-linecap="round"/>
+        <line x1="70" y1="56" x2="78" y2="56" stroke="#fffdf9" stroke-width="2.2" stroke-linecap="round"/>
+        <ellipse cx="60" cy="63" rx="4.2" ry="2.8" fill="#3a3531"/>
+        <path d="M55 69 Q60 72 65 69" fill="none" stroke="#3a3531" stroke-width="2" stroke-linecap="round"/>
+        <path d="M46 73 Q53 77 60 73 Q67 77 74 73" fill="none" stroke="#857d72" stroke-width="2" stroke-linecap="round"/>
+        <rect x="82" y="79" width="16" height="14" rx="4" fill="#d9cbb3" stroke="#5e5244" stroke-width="1.8"/>
+        <path d="M87 74 Q89 69 87 65 M93 74 Q95 69 93 65" fill="none" stroke="#9e9588" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>`,
+      badgeSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+        <circle cx="24" cy="24" r="22" fill="#efeae0" stroke="#cfc6b5" stroke-width="2"/>
+        <circle cx="14.5" cy="17" r="4.5" fill="#3a3531"/>
+        <circle cx="33.5" cy="17" r="4.5" fill="#3a3531"/>
+        <ellipse cx="24" cy="26" rx="12.5" ry="10.2" fill="#fffdf9" stroke="#3a3531" stroke-width="1.6"/>
+        <ellipse cx="18.2" cy="25.5" rx="3.4" ry="2.7" transform="rotate(-14 18.2 25.5)" fill="#3a3531"/>
+        <ellipse cx="29.8" cy="25.5" rx="3.4" ry="2.7" transform="rotate(14 29.8 25.5)" fill="#3a3531"/>
+        <circle cx="18.5" cy="25.2" r="0.9" fill="#ffffff"/>
+        <circle cx="29.5" cy="25.2" r="0.9" fill="#ffffff"/>
+        <ellipse cx="24" cy="28.8" rx="1.8" ry="1.2" fill="#3a3531"/>
+      </svg>`,
+      cornerMotifSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+        <line x1="46" y1="6" x2="46" y2="56" stroke="#7d9471" stroke-width="3" opacity="0.65"/>
+        <path d="M46 24 Q34 18 28 12 Q36 26 46 24 Z" fill="#7d9471" opacity="0.65"/>
+        <path d="M46 38 Q30 34 22 40 Q34 44 46 38 Z" fill="#7d9471" opacity="0.55"/>
+        <rect x="14" y="16" width="10" height="10" rx="2" fill="#b5483a" opacity="0.75"/>
+      </svg>`
+    },
+    {
+      id: "拉尔夫",
+      name: "拉尔夫",
+      species: "邮差猎犬",
+      tagline: "把今天的小故事寄往明天的自己",
+      signatureLabel: "航空明信片 · 红蓝斜条与邮戳",
+      signatureLayout: "ralph",
+      palette: {
+        bg: "#f2eae8",
+        cardBg: "#fcf6f4",
+        cardBgAlt: "#f5e9e6",
+        border: "#dcbfb9",
+        accent: "#b85549",
+        softAccent: "#ecd6d1",
+        ink: "#422e2b",
+        muted: "#92736d",
+        stampColor: "#466f92",
+        tapeColor: "#e6c7c1",
+        tapeStripe: "#c8776c"
+      },
+      portraitSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+        <ellipse cx="60" cy="107" rx="34" ry="7" fill="#dfcbc7" opacity="0.75"/>
+        <ellipse cx="29" cy="61" rx="11" ry="20" transform="rotate(14 29 61)" fill="#a86d55" stroke="#53362c" stroke-width="2.5"/>
+        <ellipse cx="91" cy="61" rx="11" ry="20" transform="rotate(-14 91 61)" fill="#a86d55" stroke="#53362c" stroke-width="2.5"/>
+        <path d="M33 99 C33 76 44 68 60 68 C76 68 87 76 87 99 Z" fill="#4f6f8c" stroke="#364b5e" stroke-width="2.5"/>
+        <path d="M46 70 L60 81 L74 70" fill="#f7efe9" stroke="#364b5e" stroke-width="1.8"/>
+        <rect x="64" y="83" width="16" height="12" rx="2" fill="#e6cfa9" stroke="#6c5338" stroke-width="1.8"/>
+        <path d="M64 83 L72 90 L80 83" fill="none" stroke="#6c5338" stroke-width="1.6"/>
+        <ellipse cx="60" cy="56" rx="28" ry="23" fill="#c98e73" stroke="#53362c" stroke-width="2.5"/>
+        <path d="M39 40 L81 40 L76 30 L44 30 Z" fill="#4f6f8c" stroke="#364b5e" stroke-width="2.2" stroke-linejoin="round"/>
+        <rect x="35" y="39" width="50" height="5.5" rx="2.5" fill="#324659"/>
+        <circle cx="60" cy="35" r="2.8" fill="#f0c766"/>
+        <ellipse cx="60" cy="66" rx="13" ry="10" fill="#f8ebe3"/>
+        <circle cx="48" cy="55" r="2.8" fill="#3f2720"/>
+        <circle cx="72" cy="55" r="2.8" fill="#3f2720"/>
+        <circle cx="49" cy="54" r="1" fill="#ffffff"/>
+        <circle cx="73" cy="54" r="1" fill="#ffffff"/>
+        <ellipse cx="60" cy="63" rx="4.4" ry="3" fill="#472d25"/>
+        <path d="M60 66 L60 69 M54 70 Q60 74 66 70" fill="none" stroke="#53362c" stroke-width="1.9" stroke-linecap="round"/>
+      </svg>`,
+      badgeSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+        <circle cx="24" cy="24" r="22" fill="#f2e3df" stroke="#dbb9b2" stroke-width="2"/>
+        <ellipse cx="11.5" cy="27" rx="4.5" ry="8" transform="rotate(14 11.5 27)" fill="#a86d55" stroke="#53362c" stroke-width="1.4"/>
+        <ellipse cx="36.5" cy="27" rx="4.5" ry="8" transform="rotate(-14 36.5 27)" fill="#a86d55" stroke="#53362c" stroke-width="1.4"/>
+        <ellipse cx="24" cy="27" rx="11.5" ry="9.5" fill="#c98e73" stroke="#53362c" stroke-width="1.6"/>
+        <path d="M15 20 L33 20 L30 14 L18 14 Z" fill="#4f6f8c" stroke="#364b5e" stroke-width="1.4" stroke-linejoin="round"/>
+        <rect x="13" y="19" width="22" height="2.8" rx="1.4" fill="#324659"/>
+        <ellipse cx="24" cy="30.5" rx="5.5" ry="4" fill="#f8ebe3"/>
+        <circle cx="19.5" cy="25.5" r="1.4" fill="#3f2720"/>
+        <circle cx="28.5" cy="25.5" r="1.4" fill="#3f2720"/>
+        <ellipse cx="24" cy="29" rx="1.9" ry="1.2" fill="#472d25"/>
+      </svg>`,
+      cornerMotifSvg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+        <polygon points="32,12 37,24 50,25 40,33 43,46 32,39 21,46 24,33 14,25 27,24" fill="#d97b6f" opacity="0.55"/>
+        <circle cx="32" cy="30" r="19" fill="none" stroke="#4f6f8c" stroke-width="2" stroke-dasharray="4 3" opacity="0.6"/>
+      </svg>`
+    }
+  ];
+
+  const LEGACY_MAP = {
+    tsuki: "tsuki",
+    Tsuki: "tsuki",
+    TSUKI: "tsuki",
+    "亮亮": "亮亮",
+    kaka: "kaka",
+    Kaka: "kaka",
+    KAKA: "kaka",
+    "迈尔斯": "迈尔斯",
+    "路易": "路易",
+    "老师傅": "老师傅",
+    "拉尔夫": "拉尔夫"
+  };
+
+  function normalizeAnimalId(id) {
+    if (!id) return "tsuki";
+    const key = String(id).trim();
+    if (LEGACY_MAP[key]) return LEGACY_MAP[key];
+    const lower = key.toLowerCase();
+    const found = ANIMALS.find(
+      (a) => a.id.toLowerCase() === lower || a.name.toLowerCase() === lower
+    );
+    return found ? found.id : "tsuki";
+  }
+
+  function getAnimal(id) {
+    const norm = normalizeAnimalId(id);
+    return ANIMALS.find((a) => a.id === norm) || ANIMALS[0];
+  }
+
+  global.LittleDaysAnimals = {
+    ANIMALS,
+    normalizeAnimalId,
+    getAnimal
+  };
+})(window);
+
+</script>
+  <script>
+/* decorations.js */
+(function (global) {
+  "use strict";
+
+  const STICKERS = [
+    {
+      id: "sun",
+      label: "小太阳",
+      svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+        <g stroke="#e8a43e" stroke-width="3" stroke-linecap="round">
+          <line x1="24" y1="6" x2="24" y2="11"/><line x1="24" y1="37" x2="24" y2="42"/>
+          <line x1="6" y1="24" x2="11" y2="24"/><line x1="37" y1="24" x2="42" y2="24"/>
+          <line x1="11.3" y1="11.3" x2="14.8" y2="14.8"/><line x1="33.2" y1="33.2" x2="36.7" y2="36.7"/>
+          <line x1="36.7" y1="11.3" x2="33.2" y2="14.8"/><line x1="14.8" y1="33.2" x2="11.3" y2="36.7"/>
+        </g>
+        <circle cx="24" cy="24" r="10.5" fill="#f7cf67" stroke="#d59132" stroke-width="2"/>
+        <circle cx="20.5" cy="23" r="1.2" fill="#825621"/><circle cx="27.5" cy="23" r="1.2" fill="#825621"/>
+        <path d="M21.5 26.5 Q24 28.8 26.5 26.5" fill="none" stroke="#825621" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>`
+    },
+    {
+      id: "moon",
+      label: "弯月",
+      svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+        <path d="M29 10 A14 14 0 1 0 38 32 A11 11 0 1 1 29 10 Z" fill="#f6d884" stroke="#c89e48" stroke-width="2" stroke-linejoin="round"/>
+        <circle cx="34" cy="14" r="2" fill="#f6d884"/>
+        <path d="M16 14 L17 11 L18 14 L21 15 L18 16 L17 19 L16 16 L13 15 Z" fill="#e7be62"/>
+      </svg>`
+    },
+    {
+      id: "star",
+      label: "星星",
+      svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+        <polygon points="24,7 29.2,17.6 41,19.3 32.5,27.6 34.5,39.4 24,33.8 13.5,39.4 15.5,27.6 7,19.3 18.8,17.6" fill="#f9d474" stroke="#cf983c" stroke-width="2" stroke-linejoin="round"/>
+      </svg>`
+    },
+    {
+      id: "coffee",
+      label: "手冲咖啡",
+      svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+        <path d="M17 15 Q19 11 17 8 M24 14 Q26 10 24 7 M30 15 Q32 11 30 8" fill="none" stroke="#b5977d" stroke-width="2" stroke-linecap="round"/>
+        <path d="M11 20 H33 V31 C33 36.5 28.5 39 22 39 C15.5 39 11 36.5 11 31 Z" fill="#fffaf2" stroke="#6f5340" stroke-width="2.2"/>
+        <path d="M33 23 H36.5 C39.5 23 41 25 41 27.5 C41 30 39.5 32 36.5 32 H33" fill="none" stroke="#6f5340" stroke-width="2.2"/>
+        <ellipse cx="22" cy="20" rx="11" ry="2.6" fill="#9c6a47" stroke="#6f5340" stroke-width="1.6"/>
+        <line x1="9" y1="40" x2="36" y2="40" stroke="#6f5340" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>`
+    },
+    {
+      id: "sakura",
+      label: "樱花",
+      svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+        <g fill="#f7c8cf" stroke="#d98e9a" stroke-width="1.4">
+          <ellipse cx="24" cy="14" rx="5.5" ry="8.5"/>
+          <ellipse cx="33.5" cy="21" rx="5.5" ry="8.5" transform="rotate(72 33.5 21)"/>
+          <ellipse cx="29.8" cy="32.5" rx="5.5" ry="8.5" transform="rotate(144 29.8 32.5)"/>
+          <ellipse cx="18.2" cy="32.5" rx="5.5" ry="8.5" transform="rotate(216 18.2 32.5)"/>
+          <ellipse cx="14.5" cy="21" rx="5.5" ry="8.5" transform="rotate(288 14.5 21)"/>
+        </g>
+        <circle cx="24" cy="24" r="4.2" fill="#f7dc84"/>
+      </svg>`
+    },
+    {
+      id: "clover",
+      label: "四叶草",
+      svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+        <circle cx="24" cy="15" r="7.5" fill="#9bc980" stroke="#5b8449" stroke-width="1.8"/>
+        <circle cx="15" cy="24" r="7.5" fill="#9bc980" stroke="#5b8449" stroke-width="1.8"/>
+        <circle cx="33" cy="24" r="7.5" fill="#9bc980" stroke="#5b8449" stroke-width="1.8"/>
+        <circle cx="24" cy="32" r="7.5" fill="#9bc980" stroke="#5b8449" stroke-width="1.8"/>
+        <path d="M24 31 Q25 40 31 44" fill="none" stroke="#5b8449" stroke-width="2.4" stroke-linecap="round"/>
+      </svg>`
+    },
+    {
+      id: "cloud",
+      label: "软云",
+      svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+        <path d="M14 34 H35 C39.5 34 42 30.8 42 27.2 C42 23.8 39.2 21 35.6 21 C34.8 16.3 30.6 13 25.6 13 C20.4 13 16.1 16.6 15.4 21.5 C11.4 21.8 8 24.7 8 28.4 C8 31.8 10.7 34 14 34 Z" fill="#eaf4f9" stroke="#85a8bd" stroke-width="2.2" stroke-linejoin="round"/>
+      </svg>`
+    },
+    {
+      id: "heart",
+      label: "暖心",
+      svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+        <path d="M24 40 C24 40 8 30 8 18.5 C8 13.2 12.2 9.5 17 9.5 C20.3 9.5 22.8 11.4 24 14 C25.2 11.4 27.7 9.5 31 9.5 C35.8 9.5 40 13.2 40 18.5 C40 30 24 40 24 40 Z" fill="#e98d84" stroke="#b95c54" stroke-width="2" stroke-linejoin="round"/>
+      </svg>`
+    },
+    {
+      id: "paw",
+      label: "小肉垫",
+      svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+        <ellipse cx="24" cy="30" rx="10" ry="8" fill="#d9a57f" stroke="#7d5840" stroke-width="1.8"/>
+        <ellipse cx="12.5" cy="21" rx="4.2" ry="5" transform="rotate(-18 12.5 21)" fill="#d9a57f" stroke="#7d5840" stroke-width="1.8"/>
+        <ellipse cx="20" cy="14" rx="4" ry="5.2" fill="#d9a57f" stroke="#7d5840" stroke-width="1.8"/>
+        <ellipse cx="28" cy="14" rx="4" ry="5.2" fill="#d9a57f" stroke="#7d5840" stroke-width="1.8"/>
+        <ellipse cx="35.5" cy="21" rx="4.2" ry="5" transform="rotate(18 35.5 21)" fill="#d9a57f" stroke="#7d5840" stroke-width="1.8"/>
+      </svg>`
+    },
+    {
+      id: "plane",
+      label: "纸飞机",
+      svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+        <polygon points="7,23 41,9 30,39 22,29" fill="#e6f0f5" stroke="#53778f" stroke-width="2" stroke-linejoin="round"/>
+        <line x1="41" y1="9" x2="22" y2="29" stroke="#53778f" stroke-width="2"/>
+        <polygon points="22,29 24,38 30,39" fill="#c5dbe7" stroke="#53778f" stroke-width="1.6" stroke-linejoin="round"/>
+      </svg>`
+    },
+    {
+      id: "camera",
+      label: "胶片机",
+      svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+        <rect x="7" y="15" width="34" height="24" rx="5" fill="#706257" stroke="#42372f" stroke-width="2"/>
+        <rect x="16" y="11" width="12" height="5" rx="2" fill="#a28f7f" stroke="#42372f" stroke-width="1.8"/>
+        <circle cx="24" cy="27" r="7.5" fill="#dce9ef" stroke="#42372f" stroke-width="2"/>
+        <circle cx="24" cy="27" r="3.8" fill="#516875"/>
+        <circle cx="25.5" cy="25.5" r="1.3" fill="#ffffff"/>
+        <circle cx="34.5" cy="20.5" r="2" fill="#f3d078"/>
+      </svg>`
+    },
+    {
+      id: "ginkgo",
+      label: "银杏叶",
+      svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48">
+        <path d="M24 34 L9 20 C12 12 19 10 24 14 C29 10 36 12 39 20 Z" fill="#f2cf68" stroke="#be9236" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M24 34 L24 43" fill="none" stroke="#a88035" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M24 14 L24 27 M24 27 L16 17 M24 27 L32 17" fill="none" stroke="#c89a3d" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>`
+    }
+  ];
+
+  const MOODS = ["开心", "平静", "治愈", "难过", "疲惫", "期待", "惊喜"];
+  const WEATHERS = ["晴天", "多云", "微雨", "微风", "雪天", "夜晚"];
+
+  const CARD_STYLES = [
+    { id: "auto", label: "小动物专属排版" },
+    { id: "cream", label: "奶油纸" },
+    { id: "lined", label: "横线信纸" },
+    { id: "dotted", label: "虚线手账" },
+    { id: "postcard", label: "复古明信片" },
+    { id: "polaroid", label: "拍立得" },
+    { id: "memo", label: "便签纸" },
+    { id: "blueprint", label: "蓝色信纸" }
+  ];
+
+  const PHOTO_LAYOUTS = [
+    { id: "auto", label: "智能排版" },
+    { id: "polaroid", label: "拍立得散落" },
+    { id: "filmstrip", label: "胶片胶卷" },
+    { id: "magazine", label: "杂志拼图" }
+  ];
+
+  function getSticker(id) {
+    return STICKERS.find((s) => s.id === id) || null;
+  }
+
+  function getStyleLabel(id) {
+    const found = CARD_STYLES.find((s) => s.id === id);
+    return found ? found.label : "小动物专属排版";
+  }
+
+  function getPhotoLayoutLabel(id) {
+    const found = PHOTO_LAYOUTS.find((l) => l.id === id);
+    return found ? found.label : "智能排版";
+  }
+
+  function seededRandom(seed) {
+    let s = seed % 2147483647;
+    if (s <= 0) s += 2147483646;
+    return function () {
+      s = (s * 16807) % 2147483647;
+      return (s - 1) / 2147483646;
+    };
+  }
+
+  function drawPaperGrain(ctx, w, h, seed, alpha) {
+    const rand = seededRandom(seed || 1031);
+    const count = Math.min(2800, Math.floor((w * h) / 650));
+    ctx.save();
+    for (let i = 0; i < count; i++) {
+      const x = rand() * w;
+      const y = rand() * h;
+      const r = 0.6 + rand() * 1.4;
+      const dark = rand() > 0.45;
+      ctx.fillStyle = dark
+        ? `rgba(110, 88, 62, ${(alpha || 0.032) * (0.4 + rand() * 0.8)})`
+        : `rgba(255, 255, 255, ${(alpha || 0.032) * (0.6 + rand() * 0.8)})`;
+      ctx.beginPath();
+      ctx.arc(x, y, r, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.restore();
+  }
+
+  function drawWashiTape(ctx, x, y, w, h, angleDeg, color, stripeColor) {
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.rotate((angleDeg * Math.PI) / 180);
+    ctx.fillStyle = color || "rgba(243, 216, 163, 0.84)";
+    ctx.globalAlpha = 0.88;
+    const j = 5;
+    ctx.beginPath();
+    ctx.moveTo(-w / 2, -h / 2);
+    ctx.lineTo(w / 2, -h / 2);
+    ctx.lineTo(w / 2 - j, -h / 6);
+    ctx.lineTo(w / 2, h / 6);
+    ctx.lineTo(w / 2 - j, h / 2);
+    ctx.lineTo(-w / 2, h / 2);
+    ctx.lineTo(-w / 2 + j, h / 6);
+    ctx.lineTo(-w / 2, -h / 6);
+    ctx.closePath();
+    ctx.fill();
+    ctx.clip();
+    ctx.strokeStyle = stripeColor || "rgba(218, 178, 108, 0.55)";
+    ctx.lineWidth = 4;
+    for (let sx = -w; sx < w; sx += 18) {
+      ctx.beginPath();
+      ctx.moveTo(sx, -h);
+      ctx.lineTo(sx + h * 0.9, h);
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  function drawPostmark(ctx, cx, cy, dateText, color) {
+    ctx.save();
+    ctx.translate(cx, cy);
+    ctx.rotate(-0.14);
+    ctx.strokeStyle = color || "#9d6a49";
+    ctx.fillStyle = color || "#9d6a49";
+    ctx.globalAlpha = 0.48;
+    ctx.lineWidth = 2.2;
+
+    ctx.beginPath();
+    ctx.arc(0, 0, 44, 0, Math.PI * 2);
+    ctx.stroke();
+    ctx.lineWidth = 1.4;
+    ctx.beginPath();
+    ctx.arc(0, 0, 35, 0, Math.PI * 2);
+    ctx.stroke();
+
+    ctx.font = "600 11px sans-serif";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText("LITTLE DAYS", 0, -14);
+    ctx.fillText(dateText || "2026.12.29", 0, 2);
+    ctx.fillText("POST OFFICE", 0, 16);
+
+    for (let i = -1; i <= 1; i++) {
+      ctx.beginPath();
+      const oy = i * 11;
+      ctx.moveTo(46, oy);
+      ctx.bezierCurveTo(60, oy - 7, 74, oy + 7, 88, oy);
+      ctx.bezierCurveTo(100, oy - 6, 112, oy + 6, 124, oy);
+      ctx.stroke();
+    }
+    ctx.restore();
+  }
+
+  function drawVermilionSeal(ctx, x, y, size, text) {
+    ctx.save();
+    ctx.translate(x, y);
+    ctx.fillStyle = "#b5483a";
+    ctx.globalAlpha = 0.86;
+    const r = 6;
+    ctx.beginPath();
+    ctx.moveTo(r, 0);
+    ctx.lineTo(size - r, 0);
+    ctx.quadraticCurveTo(size, 0, size, r);
+    ctx.lineTo(size, size - r);
+    ctx.quadraticCurveTo(size, size, size - r, size);
+    ctx.lineTo(r, size);
+    ctx.quadraticCurveTo(0, size, 0, size - r);
+    ctx.lineTo(0, r);
+    ctx.quadraticCurveTo(0, 0, r, 0);
+    ctx.closePath();
+    ctx.fill();
+
+    ctx.strokeStyle = "rgba(255,248,238,0.65)";
+    ctx.lineWidth = 2;
+    ctx.strokeRect(5, 5, size - 10, size - 10);
+
+    ctx.fillStyle = "#fff9f0";
+    ctx.font = `600 ${Math.round(size * 0.4)}px 'Songti SC','STSong','SimSun',serif`;
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    const chars = (text || "日常").slice(0, 2);
+    if (chars.length === 2) {
+      ctx.fillText(chars[0], size / 2, size * 0.34);
+      ctx.fillText(chars[1], size / 2, size * 0.7);
+    } else {
+      ctx.fillText(chars, size / 2, size * 0.52);
+    }
+    ctx.restore();
+  }
+
+  function drawAirmailStripe(ctx, x, y, w, h) {
+    ctx.save();
+    ctx.beginPath();
+    ctx.rect(x, y, w, h);
+    ctx.clip();
+    ctx.fillStyle = "#faf3ef";
+    ctx.fillRect(x, y, w, h);
+    const step = 34;
+    let idx = 0;
+    for (let sx = x - h; sx < x + w + h; sx += step) {
+      ctx.fillStyle = idx % 2 === 0 ? "#c86256" : "#557fa1";
+      ctx.globalAlpha = 0.72;
+      ctx.beginPath();
+      ctx.moveTo(sx, y + h);
+      ctx.lineTo(sx + 16, y + h);
+      ctx.lineTo(sx + 16 + h, y);
+      ctx.lineTo(sx + h, y);
+      ctx.closePath();
+      ctx.fill();
+      idx++;
+    }
+    ctx.restore();
+  }
+
+  global.LittleDaysDecor = {
+    STICKERS,
+    MOODS,
+    WEATHERS,
+    CARD_STYLES,
+    PHOTO_LAYOUTS,
+    getSticker,
+    getStyleLabel,
+    getPhotoLayoutLabel,
+    drawPaperGrain,
+    drawWashiTape,
+    drawPostmark,
+    drawVermilionSeal,
+    drawAirmailStripe
+  };
+})(window);
+
+</script>
+  <script>
+/* layout-engine.js */
+(function (global) {
+  "use strict";
+
+  const { getAnimal } = global.LittleDaysAnimals;
+  const { getSticker, getStyleLabel } = global.LittleDaysDecor;
+
+  function escapeHtml(str) {
+    return String(str == null ? "" : str)
+      .replace(/&/g, "&amp;")
+      .replace(/</g, "&lt;")
+      .replace(/>/g, "&gt;")
+      .replace(/"/g, "&quot;")
+      .replace(/'/g, "&#39;");
+  }
+
+  function formatDisplayDate(dateStr) {
+    if (!dateStr) return "";
+    const parts = String(dateStr).split("-");
+    if (parts.length !== 3) return dateStr;
+    return `${parts[0]}.${parts[1]}.${parts[2]}`;
+  }
+
+  function extractPhotos(entry) {
+    if (!entry) return [];
+    if (Array.isArray(entry.photos) && entry.photos.length) {
+      return entry.photos.filter(Boolean);
+    }
+    if (entry.photo) return [entry.photo];
+    return [];
+  }
+
+  function resolvePhotoLayout(requested, count) {
+    if (!count) return "none";
+    if (requested && requested !== "auto") return requested;
+    if (count === 1) return "hero";
+    if (count === 2) return "dual";
+    if (count === 3) return "magazine";
+    return "grid";
+  }
+
+  function getTextTier(text) {
+    const clean = String(text || "").replace(/\s/g, "");
+    if (!clean.length) return "empty";
+    if (clean.length <= 42) return "short";
+    if (clean.length <= 130) return "medium";
+    return "long";
+  }
+
+  function buildCardModel(entry) {
+    const animal = getAnimal(entry.animal);
+    const requestedStyle = entry.style || "auto";
+    const isSignature = requestedStyle === "auto";
+    const effectiveStyle = isSignature ? animal.signatureLayout : requestedStyle;
+    const photos = extractPhotos(entry);
+    const photoLayout = resolvePhotoLayout(entry.photoLayout || "auto", photos.length);
+    const stickerIds = Array.isArray(entry.stickers) ? entry.stickers.slice(0, 4) : [];
+    const stickers = stickerIds.map((id) => getSticker(id)).filter(Boolean);
+    const textTier = getTextTier(entry.text);
+
+    return {
+      id: entry.id || "",
+      title: String(entry.title || "").trim(),
+      text: String(entry.text || ""),
+      date: entry.date || "",
+      displayDate: formatDisplayDate(entry.date),
+      time: entry.time || "",
+      mood: entry.mood || "",
+      weather: entry.weather || "",
+      animal,
+      requestedStyle,
+      isSignature,
+      effectiveStyle,
+      styleLabel: isSignature ? `专属 · ${animal.signatureLabel}` : getStyleLabel(requestedStyle),
+      photos,
+      photoLayout,
+      stickers,
+      textTier,
+      sealText: entry.mood ? entry.mood.slice(0, 2) : animal.name.slice(0, 2)
+    };
+  }
+
+  function renderPhotosHTML(model) {
+    if (!model.photos.length) return "";
+    const layoutClass = `photo-collage layout-${model.photoLayout}`;
+    const items = model.photos
+      .map((src, i) => {
+        const tilt = model.photoLayout === "polaroid" ? ` data-tilt="${i % 3}"` : "";
+        return `<figure class="collage-item"${tilt}><img src="${escapeHtml(src)}" alt="日记照片 ${i + 1}" loading="lazy"></figure>`;
+      })
+      .join("");
+    return `<div class="${layoutClass}" data-count="${model.photos.length}">${items}</div>`;
+  }
+
+  function renderDecorHTML(model) {
+    const pieces = [];
+    const s = model.effectiveStyle;
+    if (s === "tsuki" || s === "cream" || s === "memo" || s === "liangliang") {
+      pieces.push(`<span class="deco-tape" aria-hidden="true"></span>`);
+    }
+    if (s === "liangliang") {
+      pieces.push(`<span class="deco-tape deco-tape-right" aria-hidden="true"></span>`);
+    }
+    if (s === "ralph" || s === "postcard") {
+      pieces.push(`<span class="deco-airmail-top" aria-hidden="true"></span>`);
+      pieces.push(
+        `<span class="deco-postmark" aria-hidden="true"><strong>POST</strong><small>${escapeHtml(model.displayDate || "TODAY")}</small></span>`
+      );
+    }
+    if (s === "myles") {
+      pieces.push(
+        `<span class="deco-stamp-box" aria-hidden="true"><small>FOREST</small><b>${escapeHtml(model.displayDate.slice(5) || "NOTE")}</b></span>`
+      );
+    }
+    if (s === "master") {
+      pieces.push(
+        `<span class="deco-seal" aria-hidden="true">${escapeHtml(model.sealText)}</span>`
+      );
+    }
+    if (s === "kaka") {
+      pieces.push(
+        `<span class="deco-ticket-tab" aria-hidden="true">${escapeHtml(model.displayDate.slice(5) || "DAY")}</span>`
+      );
+    }
+    if (s === "louis") {
+      pieces.push(`<span class="deco-window-frame" aria-hidden="true"></span>`);
+    }
+    pieces.push(
+      `<span class="deco-corner-motif" aria-hidden="true">${model.animal.cornerMotifSvg}</span>`
+    );
+    return pieces.join("");
+  }
+
+  function renderCardHTML(entry, options) {
+    const opts = options || {};
+    const model = buildCardModel(entry);
+    const { animal } = model;
+    const isPreview = Boolean(opts.preview);
+
+    const metaParts = [];
+    if (model.displayDate) metaParts.push(`<span class="meta-date">${escapeHtml(model.displayDate)}</span>`);
+    if (model.time) metaParts.push(`<span class="meta-time">${escapeHtml(model.time)}</span>`);
+    if (model.weather) metaParts.push(`<span class="meta-pill">${escapeHtml(model.weather)}</span>`);
+    if (model.mood) metaParts.push(`<span class="meta-pill mood">${escapeHtml(model.mood)}</span>`);
+
+    const stickersHtml = model.stickers.length
+      ? `<div class="card-stickers" aria-label="贴纸">${model.stickers
+          .map((st) => `<span class="sticker-chip" title="${escapeHtml(st.label)}">${st.svg}</span>`)
+          .join("")}</div>`
+      : "";
+
+    const titleHtml = model.title
+      ? `<h3 class="entry-title">${escapeHtml(model.title)}</h3>`
+      : "";
+
+    const bodyText = model.text || (isPreview && !model.photos.length ? "你的文字会显示在这里……" : "");
+    const textHtml = bodyText
+      ? `<div class="entry-text tier-${model.textTier}${!model.text && isPreview ? " is-placeholder" : ""}">${escapeHtml(bodyText)}</div>`
+      : "";
+
+    const actionsHtml =
+      opts.showActions && model.id
+        ? `<div class="entry-actions">
+            <button type="button" data-action="edit" data-id="${escapeHtml(model.id)}">✎ 编辑</button>
+            <button type="button" data-action="export" data-id="${escapeHtml(model.id)}">↓ 导出卡片</button>
+            <button type="button" class="danger" data-action="delete" data-id="${escapeHtml(model.id)}">删除</button>
+          </div>`
+        : "";
+
+    const styleVars = [
+      `--c-bg:${animal.palette.cardBg}`,
+      `--c-bg-alt:${animal.palette.cardBgAlt}`,
+      `--c-border:${animal.palette.border}`,
+      `--c-accent:${animal.palette.accent}`,
+      `--c-soft:${animal.palette.softAccent}`,
+      `--c-ink:${animal.palette.ink}`,
+      `--c-muted:${animal.palette.muted}`,
+      `--c-stamp:${animal.palette.stampColor}`,
+      `--c-tape:${animal.palette.tapeColor}`,
+      `--c-tape-stripe:${animal.palette.tapeStripe}`
+    ].join(";");
+
+    return `<article class="diary-card style-${escapeHtml(model.effectiveStyle)} animal-${escapeHtml(animal.signatureLayout)}${isPreview ? " is-preview" : ""}" style="${styleVars}" data-id="${escapeHtml(model.id)}" data-animal="${escapeHtml(animal.id)}">
+      ${renderDecorHTML(model)}
+      <header class="entry-head">
+        <div class="entry-meta">${metaParts.join("")}</div>
+        <div class="entry-author">
+          <span class="author-badge">${animal.badgeSvg}</span>
+          <span>${escapeHtml(animal.name)}</span>
+        </div>
+      </header>
+      <div class="entry-body">
+        ${titleHtml}
+        ${textHtml}
+        ${renderPhotosHTML(model)}
+        ${stickersHtml}
+      </div>
+      <footer class="entry-foot">
+        <span class="style-caption">${escapeHtml(model.styleLabel)}</span>
+        ${actionsHtml}
+      </footer>
+      <div class="entry-portrait" aria-hidden="true">${animal.portraitSvg}</div>
+    </article>`;
+  }
+
+  global.LittleDaysLayout = {
+    escapeHtml,
+    formatDisplayDate,
+    extractPhotos,
+    resolvePhotoLayout,
+    buildCardModel,
+    renderCardHTML
+  };
+})(window);
+
+</script>
+  <script>
+/* exporter.js */
+(function (global) {
+  "use strict";
+
+  const { getAnimal } = global.LittleDaysAnimals;
+  const {
+    drawPaperGrain,
+    drawWashiTape,
+    drawPostmark,
+    drawVermilionSeal,
+    drawAirmailStripe
+  } = global.LittleDaysDecor;
+  const { buildCardModel } = global.LittleDaysLayout;
+
+  function loadImage(src) {
+    return new Promise((resolve) => {
+      if (!src) {
+        resolve(null);
+        return;
+      }
+      const img = new Image();
+      img.onload = () => resolve(img);
+      img.onerror = () => resolve(null);
+      img.src = src;
+    });
+  }
+
+  function svgToImage(svgMarkup) {
+    if (!svgMarkup) return Promise.resolve(null);
+    const dataUrl = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(svgMarkup);
+    return loadImage(dataUrl);
+  }
+
+  function roundRectPath(ctx, x, y, w, h, r) {
+    const radius = Math.min(r, w / 2, h / 2);
+    ctx.beginPath();
+    ctx.moveTo(x + radius, y);
+    ctx.lineTo(x + w - radius, y);
+    ctx.quadraticCurveTo(x + w, y, x + w, y + radius);
+    ctx.lineTo(x + w, y + h - radius);
+    ctx.quadraticCurveTo(x + w, y + h, x + w - radius, y + h);
+    ctx.lineTo(x + radius, y + h);
+    ctx.quadraticCurveTo(x, y + h, x, y + h - radius);
+    ctx.lineTo(x, y + radius);
+    ctx.quadraticCurveTo(x, y, x + radius, y);
+    ctx.closePath();
+  }
+
+  function drawCoverImage(ctx, img, x, y, w, h, radius) {
+    if (!img || !img.width || !img.height) return;
+    ctx.save();
+    roundRectPath(ctx, x, y, w, h, radius || 12);
+    ctx.clip();
+    const imgRatio = img.width / img.height;
+    const boxRatio = w / h;
+    let sx = 0,
+      sy = 0,
+      sw = img.width,
+      sh = img.height;
+    if (imgRatio > boxRatio) {
+      sw = img.height * boxRatio;
+      sx = (img.width - sw) / 2;
+    } else {
+      sh = img.width / boxRatio;
+      sy = (img.height - sh) / 2;
+    }
+    ctx.drawImage(img, sx, sy, sw, sh, x, y, w, h);
+    ctx.restore();
+  }
+
+  function wrapParagraphs(ctx, text, maxWidth) {
+    const lines = [];
+    const paragraphs = String(text || "").split(/\r?\n/);
+    for (const para of paragraphs) {
+      if (!para.length) {
+        lines.push("");
+        continue;
+      }
+      let current = "";
+      for (const ch of para) {
+        const test = current + ch;
+        if (ctx.measureText(test).width > maxWidth && current.length > 0) {
+          lines.push(current);
+          current = ch;
+        } else {
+          current = test;
+        }
+      }
+      if (current.length) lines.push(current);
+    }
+    return lines;
+  }
+
+  function dataUrlToBlob(dataUrl) {
+    const parts = String(dataUrl || "").split(",");
+    const mimeMatch = (parts[0] || "").match(/:(.*?);/);
+    const mime = mimeMatch ? mimeMatch[1] : "image/png";
+    const bin = atob(parts[1] || "");
+    const len = bin.length;
+    const bytes = new Uint8Array(len);
+    for (let i = 0; i < len; i++) bytes[i] = bin.charCodeAt(i);
+    return new Blob([bytes], { type: mime });
+  }
+
+  function canvasToResult(canvas, filename) {
+    const dataUrl = canvas.toDataURL("image/png");
+    return new Promise((resolve) => {
+      if (typeof canvas.toBlob === "function") {
+        canvas.toBlob(
+          (blob) => {
+            resolve({
+              dataUrl,
+              blob: blob || dataUrlToBlob(dataUrl),
+              filename
+            });
+          },
+          "image/png",
+          1.0
+        );
+      } else {
+        resolve({
+          dataUrl,
+          blob: dataUrlToBlob(dataUrl),
+          filename
+        });
+      }
+    });
+  }
+
+  function downloadDataUrl(dataUrl, filename) {
+    const a = document.createElement("a");
+    a.download = filename;
+    a.href = dataUrl;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+  }
+
+  async function shareExportResult(result) {
+    if (!result || !result.blob || typeof navigator === "undefined" || typeof navigator.share !== "function") {
+      return false;
+    }
+    try {
+      const file = new File([result.blob], result.filename || "little-days.png", { type: "image/png" });
+      if (typeof navigator.canShare === "function" && !navigator.canShare({ files: [file] })) {
+        return false;
+      }
+      await navigator.share({
+        files: [file],
+        title: result.filename || "little days"
+      });
+      return true;
+    } catch (err) {
+      if (err && err.name === "AbortError") return true;
+      return false;
+    }
+  }
+
+  function getPhotoBlockHeight(layout, count, innerW) {
+    if (!count) return 0;
+    if (layout === "hero") return 460;
+    if (layout === "dual") return 340;
+    if (layout === "magazine") return 470;
+    if (layout === "filmstrip") {
+      const cols = Math.min(count, 2);
+      const rows = Math.ceil(count / cols);
+      return rows * 290 + 96;
+    }
+    if (layout === "polaroid") {
+      const rows = Math.ceil(count / 2);
+      return rows * 370 + 36;
+    }
+    const rows = Math.ceil(count / 2);
+    return rows * 310 + (rows - 1) * 18;
+  }
+
+  function drawCardBackgroundAndChrome(ctx, w, h, model, cornerImg) {
+    const { animal, effectiveStyle } = model;
+    const p = animal.palette;
+
+    // Outer desk frame
+    ctx.fillStyle = p.bg;
+    ctx.fillRect(0, 0, w, h);
+
+    const m = 34;
+    const cw = w - m * 2;
+    const ch = h - m * 2;
+
+    // Soft card drop shadow
+    ctx.save();
+    ctx.shadowColor = "rgba(70, 52, 32, 0.14)";
+    ctx.shadowBlur = 30;
+    ctx.shadowOffsetY = 12;
+    ctx.fillStyle = p.cardBg;
+    roundRectPath(ctx, m, m, cw, ch, effectiveStyle === "postcard" || effectiveStyle === "ralph" ? 12 : 28);
+    ctx.fill();
+    ctx.restore();
+
+    // Base fill per style
+    ctx.save();
+    roundRectPath(ctx, m, m, cw, ch, effectiveStyle === "postcard" || effectiveStyle === "ralph" ? 12 : 28);
+    ctx.clip();
+
+    if (effectiveStyle === "cream" || effectiveStyle === "tsuki") {
+      ctx.fillStyle = "#fffaf0";
+    } else if (effectiveStyle === "lined") {
+      ctx.fillStyle = "#fffefa";
+    } else if (effectiveStyle === "memo") {
+      ctx.fillStyle = "#fff8cf";
+    } else if (effectiveStyle === "blueprint") {
+      ctx.fillStyle = "#eef5f8";
+    } else if (effectiveStyle === "polaroid") {
+      ctx.fillStyle = "#ffffff";
+    } else if (effectiveStyle === "postcard" || effectiveStyle === "ralph") {
+      ctx.fillStyle = "#fcf5f2";
+    } else {
+      ctx.fillStyle = p.cardBg;
+    }
+    ctx.fillRect(m, m, cw, ch);
+
+    drawPaperGrain(ctx, w, h, 2026 + (model.date || "").length * 17, 0.036);
+
+    if (effectiveStyle === "lined") {
+      ctx.strokeStyle = "#e3dfeb";
+      ctx.lineWidth = 2;
+      for (let ly = m + 132; ly < m + ch - 40; ly += 60) {
+        ctx.beginPath();
+        ctx.moveTo(m + 48, ly);
+        ctx.lineTo(m + cw - 48, ly);
+        ctx.stroke();
+      }
+      ctx.strokeStyle = "#e9b9b3";
+      ctx.beginPath();
+      ctx.moveTo(m + 108, m);
+      ctx.lineTo(m + 108, m + ch);
+      ctx.stroke();
+    }
+
+    if (effectiveStyle === "blueprint") {
+      ctx.strokeStyle = "rgba(130, 168, 190, 0.25)";
+      ctx.lineWidth = 1.5;
+      for (let gx = m + 40; gx < m + cw; gx += 44) {
+        ctx.beginPath();
+        ctx.moveTo(gx, m);
+        ctx.lineTo(gx, m + ch);
+        ctx.stroke();
+      }
+      for (let gy = m + 40; gy < m + ch; gy += 44) {
+        ctx.beginPath();
+        ctx.moveTo(m, gy);
+        ctx.lineTo(m + cw, gy);
+        ctx.stroke();
+      }
+    }
+
+    if (effectiveStyle === "memo") {
+      ctx.fillStyle = p.accent;
+      ctx.globalAlpha = 0.7;
+      ctx.fillRect(m, m, 18, ch);
+      ctx.globalAlpha = 1;
+    }
+
+    if (effectiveStyle === "postcard" || effectiveStyle === "ralph") {
+      drawAirmailStripe(ctx, m, m, cw, 20);
+      drawAirmailStripe(ctx, m, m + ch - 20, cw, 20);
+    }
+
+    if (cornerImg) {
+      ctx.globalAlpha = 0.48;
+      ctx.drawImage(cornerImg, m + cw - 150, m + 56, 118, 118);
+      ctx.globalAlpha = 1;
+    }
+
+    ctx.restore();
+
+    // Borders
+    ctx.save();
+    roundRectPath(ctx, m, m, cw, ch, effectiveStyle === "postcard" || effectiveStyle === "ralph" ? 12 : 28);
+    ctx.strokeStyle = p.border;
+    ctx.lineWidth = effectiveStyle === "postcard" || effectiveStyle === "ralph" ? 4 : 3;
+    if (effectiveStyle === "dotted" || effectiveStyle === "tsuki") {
+      ctx.setLineDash([12, 9]);
+    }
+    ctx.stroke();
+    ctx.restore();
+
+    if (effectiveStyle === "louis") {
+      ctx.save();
+      roundRectPath(ctx, m + 16, m + 16, cw - 32, ch - 32, 20);
+      ctx.strokeStyle = p.border;
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    if (effectiveStyle === "myles") {
+      ctx.save();
+      const sx = m + cw - 148;
+      const sy = m + 42;
+      ctx.fillStyle = "#fff9f1";
+      ctx.strokeStyle = p.accent;
+      ctx.lineWidth = 2.5;
+      ctx.setLineDash([6, 4]);
+      ctx.fillRect(sx, sy, 96, 108);
+      ctx.strokeRect(sx, sy, 96, 108);
+      ctx.setLineDash([]);
+      ctx.fillStyle = p.accent;
+      ctx.font = "600 16px sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText("FOREST", sx + 48, sy + 42);
+      ctx.font = "700 22px Georgia, serif";
+      ctx.fillText((model.displayDate || "").slice(5) || "NOTE", sx + 48, sy + 76);
+      ctx.restore();
+    }
+
+    if (effectiveStyle === "kaka") {
+      ctx.save();
+      roundRectPath(ctx, m + 36, m - 14, 152, 42, 16);
+      ctx.fillStyle = p.accent;
+      ctx.fill();
+      ctx.fillStyle = "#ffffff";
+      ctx.font = "600 20px sans-serif";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.fillText((model.displayDate || "TODAY").slice(5), m + 112, m + 7);
+      ctx.restore();
+    }
+
+    // Tape / Postmark / Seal
+    if (effectiveStyle === "tsuki" || effectiveStyle === "cream" || effectiveStyle === "memo") {
+      drawWashiTape(ctx, w / 2, m + 6, 200, 38, -2.5, p.tapeColor, p.tapeStripe);
+    }
+    if (effectiveStyle === "liangliang") {
+      drawWashiTape(ctx, m + 112, m + 20, 168, 34, -8, p.tapeColor, p.tapeStripe);
+      drawWashiTape(ctx, m + cw - 110, m + ch - 22, 152, 30, -6, p.tapeColor, p.tapeStripe);
+    }
+    if (effectiveStyle === "ralph" || effectiveStyle === "postcard") {
+      drawPostmark(ctx, m + cw - 196, m + 118, model.displayDate, p.stampColor);
+    }
+    if (effectiveStyle === "master") {
+      drawVermilionSeal(ctx, m + cw - 134, m + 66, 72, model.sealText);
+    }
+  }
+
+  function drawPhotos(ctx, photoImgs, layout, x, y, w) {
+    const imgs = photoImgs.filter(Boolean);
+    if (!imgs.length) return y;
+
+    if (layout === "hero") {
+      const h = 440;
+      ctx.save();
+      ctx.shadowColor = "rgba(40,30,20,0.14)";
+      ctx.shadowBlur = 18;
+      ctx.shadowOffsetY = 8;
+      ctx.fillStyle = "#fff";
+      roundRectPath(ctx, x, y, w, h + 18, 18);
+      ctx.fill();
+      ctx.restore();
+      drawCoverImage(ctx, imgs[0], x + 10, y + 10, w - 20, h - 2, 12);
+      return y + h + 28;
+    }
+
+    if (layout === "dual") {
+      const gap = 20;
+      const cellW = (w - gap) / 2;
+      const cellH = 330;
+      imgs.slice(0, 2).forEach((img, idx) => {
+        drawCoverImage(ctx, img, x + idx * (cellW + gap), y, cellW, cellH, 16);
+      });
+      return y + cellH + 16;
+    }
+
+    if (layout === "magazine" && imgs.length >= 3) {
+      const gap = 18;
+      const leftW = Math.floor((w - gap) * 0.58);
+      const rightW = w - gap - leftW;
+      const totalH = 456;
+      const rightH = (totalH - gap) / 2;
+      drawCoverImage(ctx, imgs[0], x, y, leftW, totalH, 16);
+      drawCoverImage(ctx, imgs[1], x + leftW + gap, y, rightW, rightH, 16);
+      drawCoverImage(ctx, imgs[2], x + leftW + gap, y + rightH + gap, rightW, rightH, 16);
+      return y + totalH + 16;
+    }
+
+    if (layout === "filmstrip") {
+      const cols = Math.min(imgs.length, 2);
+      const rows = Math.ceil(imgs.length / cols);
+      const stripH = rows * 290 + 82;
+      ctx.save();
+      roundRectPath(ctx, x, y, w, stripH, 14);
+      ctx.fillStyle = "#2b2522";
+      ctx.fill();
+      ctx.fillStyle = "#f2eae0";
+      for (let sx = x + 22; sx < x + w - 26; sx += 44) {
+        roundRectPath(ctx, sx, y + 14, 22, 14, 4);
+        ctx.fill();
+        roundRectPath(ctx, sx, y + stripH - 28, 22, 14, 4);
+        ctx.fill();
+      }
+      ctx.restore();
+      const pad = 22;
+      const gap = 18;
+      const cellW = (w - pad * 2 - gap * (cols - 1)) / cols;
+      const cellH = 266;
+      imgs.forEach((img, idx) => {
+        const c = idx % cols;
+        const r = Math.floor(idx / cols);
+        drawCoverImage(ctx, img, x + pad + c * (cellW + gap), y + 42 + r * 286, cellW, cellH, 6);
+      });
+      return y + stripH + 16;
+    }
+
+    if (layout === "polaroid") {
+      const gap = 28;
+      const cellW = (w - gap) / 2;
+      const cellH = 310;
+      const angles = [-0.032, 0.028, 0.018, -0.026];
+      imgs.forEach((img, idx) => {
+        const c = idx % 2;
+        const r = Math.floor(idx / 2);
+        const cx = x + c * (cellW + gap) + cellW / 2;
+        const cy = y + r * 365 + (cellH + 54) / 2;
+        ctx.save();
+        ctx.translate(cx, cy);
+        ctx.rotate(angles[idx % angles.length]);
+        ctx.shadowColor = "rgba(45, 34, 22, 0.18)";
+        ctx.shadowBlur = 18;
+        ctx.shadowOffsetY = 8;
+        ctx.fillStyle = "#ffffff";
+        ctx.fillRect(-cellW / 2, -(cellH + 54) / 2, cellW, cellH + 54);
+        ctx.restore();
+
+        ctx.save();
+        ctx.translate(cx, cy);
+        ctx.rotate(angles[idx % angles.length]);
+        drawCoverImage(ctx, img, -cellW / 2 + 14, -(cellH + 54) / 2 + 14, cellW - 28, cellH - 28, 4);
+        ctx.fillStyle = "#9b8c79";
+        ctx.font = "italic 18px Georgia, serif";
+        ctx.textAlign = "center";
+        ctx.fillText(`#0${idx + 1}`, 0, (cellH + 54) / 2 - 20);
+        ctx.restore();
+      });
+      const rows = Math.ceil(imgs.length / 2);
+      return y + rows * 365 + 20;
+    }
+
+    // Standard 2-col grid
+    const gap = 18;
+    const cellW = (w - gap) / 2;
+    const cellH = 296;
+    imgs.forEach((img, idx) => {
+      const c = idx % 2;
+      const r = Math.floor(idx / 2);
+      drawCoverImage(ctx, img, x + c * (cellW + gap), y + r * (cellH + gap), cellW, cellH, 16);
+    });
+    const rows = Math.ceil(imgs.length / 2);
+    return y + rows * (cellH + gap);
+  }
+
+  async function exportDiaryCardPNG(entry, options) {
+    if (!entry) return null;
+    const model = buildCardModel(entry);
+    const { animal } = model;
+    const p = animal.palette;
+
+    const canvas = document.createElement("canvas");
+    const ctx = canvas.getContext("2d");
+    const width = 1200;
+    const padX = 104;
+    const innerW = width - padX * 2;
+    const textMaxW = innerW - 18;
+
+    const fontSize = model.textTier === "short" ? 48 : model.textTier === "medium" ? 40 : 35;
+    const lineH = Math.round(fontSize * 1.62);
+    ctx.font = `${fontSize}px 'Songti SC','STSong','SimSun',Georgia,serif`;
+    const bodyLines = model.text ? wrapParagraphs(ctx, model.text, textMaxW) : [];
+
+    const titleH = model.title ? 76 : 0;
+    const photoH = getPhotoBlockHeight(model.photoLayout, model.photos.length, innerW);
+    const stickerH = model.stickers.length ? 86 : 0;
+
+    const height = Math.max(
+      620,
+      200 + titleH + bodyLines.length * lineH + (photoH ? photoH + 34 : 0) + stickerH + 210
+    );
+
+    canvas.width = width;
+    canvas.height = height;
+
+    const [portraitImg, cornerImg, photoImgs, stickerImgs] = await Promise.all([
+      svgToImage(animal.portraitSvg),
+      svgToImage(animal.cornerMotifSvg),
+      Promise.all(model.photos.map((src) => loadImage(src))),
+      Promise.all(model.stickers.map((s) => svgToImage(s.svg)))
+    ]);
+
+    drawCardBackgroundAndChrome(ctx, width, height, model, cornerImg);
+
+    // Header meta
+    let y = 120;
+    ctx.fillStyle = p.muted;
+    ctx.font = "600 24px -apple-system,'PingFang SC','Microsoft YaHei',sans-serif";
+    const meta = [model.displayDate, model.time, model.weather, model.mood].filter(Boolean).join("   ·   ");
+    ctx.fillText(meta, padX, y);
+
+    ctx.strokeStyle = p.border;
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(padX, y + 24);
+    ctx.lineTo(width - padX - (model.effectiveStyle === "master" ? 110 : 0), y + 24);
+    ctx.stroke();
+
+    y += 88;
+
+    // Optional title
+    if (model.title) {
+      ctx.fillStyle = p.ink;
+      ctx.font = "700 44px 'Songti SC','STSong','SimSun',Georgia,serif";
+      ctx.fillText(model.title, padX, y);
+      y += 74;
+    }
+
+    // Body text
+    ctx.fillStyle = p.ink;
+    ctx.font = `${fontSize}px 'Songti SC','STSong','SimSun',Georgia,serif`;
+    for (const line of bodyLines) {
+      ctx.fillText(line, padX, y);
+      y += lineH;
+    }
+
+    // Photos
+    if (photoImgs.some(Boolean)) {
+      y += 26;
+      y = drawPhotos(ctx, photoImgs, model.photoLayout, padX, y, innerW);
+    }
+
+    // Stickers
+    const validStickers = stickerImgs.filter(Boolean);
+    if (validStickers.length) {
+      y += 26;
+      validStickers.forEach((stImg, idx) => {
+        ctx.drawImage(stImg, padX + idx * 72, y, 56, 56);
+      });
+    }
+
+    // Bottom footer + animal portrait
+    const footY = height - 86;
+    ctx.fillStyle = p.muted;
+    ctx.font = "500 21px -apple-system,'PingFang SC','Microsoft YaHei',sans-serif";
+    ctx.fillText(`little days  ·  ${animal.name}  ·  ${model.styleLabel}`, padX, footY);
+
+    if (portraitImg) {
+      ctx.drawImage(portraitImg, width - 252, height - 242, 168, 168);
+    }
+
+    const filename = `little-days-${model.date || "card"}-${animal.name}.png`;
+    const result = await canvasToResult(canvas, filename);
+    if (options && options.autoDownload) {
+      downloadDataUrl(result.dataUrl, result.filename);
+    }
+    return result;
+  }
+
+  async function exportAnnualSpecialPNG(allEntries, year, options) {
+    const yearStr = String(year);
+    const list = (allEntries || []).filter((e) => String(e.date || "").startsWith(yearStr));
+    const daysSet = new Set(list.map((e) => e.date).filter(Boolean));
+    const totalWords = list.reduce(
+      (sum, e) => sum + String(e.text || "").replace(/\s/g, "").length,
+      0
+    );
+    const totalPhotos = list.reduce(
+      (sum, e) => sum + (Array.isArray(e.photos) ? e.photos.length : e.photo ? 1 : 0),
+      0
+    );
+
+    const monthCounts = new Array(12).fill(0);
+    const animalCounts = {};
+    const moodCounts = {};
+    for (const e of list) {
+      const m = parseInt(String(e.date || "").slice(5, 7), 10);
+      if (m >= 1 && m <= 12) monthCounts[m - 1]++;
+      const a = getAnimal(e.animal);
+      animalCounts[a.id] = (animalCounts[a.id] || 0) + 1;
+      if (e.mood) moodCounts[e.mood] = (moodCounts[e.mood] || 0) + 1;
+    }
+
+    const sortedAnimals = Object.entries(animalCounts).sort((a, b) => b[1] - a[1]);
+    const topAnimal = sortedAnimals.length ? getAnimal(sortedAnimals[0][0]) : getAnimal("tsuki");
+    const sortedMoods = Object.entries(moodCounts).sort((a, b) => b[1] - a[1]).slice(0, 6);
+    const highlights = list
+      .slice()
+      .sort((a, b) => {
+        const scoreA = (Array.isArray(a.photos) && a.photos.length ? 300 : 0) + String(a.text || "").length;
+        const scoreB = (Array.isArray(b.photos) && b.photos.length ? 300 : 0) + String(b.text || "").length;
+        return scoreB - scoreA;
+      })
+      .slice(0, 4);
+
+    const width = 1200;
+    const height = 1320 + highlights.length * 164;
+    const canvas = document.createElement("canvas");
+    canvas.width = width;
+    canvas.height = height;
+    const ctx = canvas.getContext("2d");
+
+    // Background & magazine frame
+    ctx.fillStyle = "#f4ede0";
+    ctx.fillRect(0, 0, width, height);
+    drawPaperGrain(ctx, width, height, 777 + Number(year), 0.04);
+
+    ctx.save();
+    roundRectPath(ctx, 42, 42, width - 84, height - 84, 30);
+    ctx.fillStyle = "#fffdf6";
+    ctx.fill();
+    ctx.strokeStyle = "#dfd2b9";
+    ctx.lineWidth = 3;
+    ctx.stroke();
+    ctx.restore();
+
+    drawWashiTape(ctx, width / 2, 44, 240, 40, -1.8, "#f0d49c", "#dfb56d");
+
+    const topPortrait = await svgToImage(topAnimal.portraitSvg);
+    const companionImgs = await Promise.all(
+      sortedAnimals.slice(0, 4).map(([id]) => svgToImage(getAnimal(id).badgeSvg))
+    );
+    const highlightPhotos = await Promise.all(
+      highlights.map((e) => {
+        const src = Array.isArray(e.photos) && e.photos.length ? e.photos[0] : e.photo || null;
+        return loadImage(src);
+      })
+    );
+    const highlightBadges = await Promise.all(
+      highlights.map((e) => svgToImage(getAnimal(e.animal).badgeSvg))
+    );
+
+    // Masthead
+    ctx.fillStyle = "#9b8971";
+    ctx.font = "600 22px Georgia, serif";
+    ctx.textAlign = "center";
+    ctx.fillText("LITTLE DAYS  ·  MY YEAR IN LITTLE MOMENTS", width / 2, 134);
+
+    ctx.fillStyle = "#403127";
+    ctx.font = "700 66px 'Songti SC','STSong','SimSun',Georgia,serif";
+    ctx.fillText(`${yearStr} 年度特刊`, width / 2, 224);
+
+    ctx.fillStyle = "#8c7a64";
+    ctx.font = "400 25px 'Songti SC','STSong','SimSun',serif";
+    ctx.fillText(
+      `这一年共写下 ${list.length} 段日常，被 ${topAnimal.name} 陪伴最多。`,
+      width / 2,
+      276
+    );
+    ctx.textAlign = "left";
+
+    // Divider
+    ctx.strokeStyle = "#e3d6be";
+    ctx.lineWidth = 2;
+    ctx.beginPath();
+    ctx.moveTo(96, 316);
+    ctx.lineTo(width - 96, 316);
+    ctx.stroke();
+
+    // 4 KPI capsules
+    const kpiData = [
+      { label: "记录天数", value: String(daysSet.size) },
+      { label: "累计字数", value: String(totalWords) },
+      { label: "珍藏照片", value: String(totalPhotos) },
+      { label: "年度伙伴", value: topAnimal.name }
+    ];
+    const gap = 22;
+    const cardW = (width - 192 - gap * 3) / 4;
+    kpiData.forEach((k, idx) => {
+      const kx = 96 + idx * (cardW + gap);
+      ctx.save();
+      roundRectPath(ctx, kx, 356, cardW, 148, 22);
+      ctx.fillStyle = idx === 3 ? topAnimal.palette.cardBg : "#fcf6e8";
+      ctx.fill();
+      ctx.strokeStyle = "#e6d8be";
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      ctx.restore();
+
+      ctx.fillStyle = "#8d7b64";
+      ctx.font = "500 20px sans-serif";
+      ctx.fillText(k.label, kx + 26, 404);
+      ctx.fillStyle = "#3f3026";
+      ctx.font = "700 42px Georgia, serif";
+      ctx.fillText(k.value, kx + 26, 468);
+    });
+
+    if (topPortrait) {
+      ctx.drawImage(topPortrait, width - 216, 342, 108, 108);
+    }
+
+    // 12-month bar chart
+    let cy = 564;
+    ctx.fillStyle = "#46372c";
+    ctx.font = "700 28px 'Songti SC','STSong','SimSun',serif";
+    ctx.fillText("月度记录轨迹", 96, cy);
+
+    const chartX = 96;
+    const chartY = cy + 28;
+    const chartW = width - 192;
+    const chartH = 190;
+    ctx.save();
+    roundRectPath(ctx, chartX, chartY, chartW, chartH, 22);
+    ctx.fillStyle = "#fbf5e8";
+    ctx.fill();
+    ctx.strokeStyle = "#e8dcc4";
+    ctx.lineWidth = 2;
+    ctx.stroke();
+    ctx.restore();
+
+    const maxMonth = Math.max(1, ...monthCounts);
+    const barSlot = (chartW - 64) / 12;
+    monthCounts.forEach((count, i) => {
+      const bx = chartX + 32 + i * barSlot + barSlot * 0.22;
+      const bw = barSlot * 0.56;
+      const bh = Math.max(8, (count / maxMonth) * 110);
+      const by = chartY + 138 - bh;
+      roundRectPath(ctx, bx, by, bw, bh, 8);
+      ctx.fillStyle = count > 0 ? topAnimal.palette.accent : "#e5dccb";
+      ctx.fill();
+      ctx.fillStyle = "#8a7a65";
+      ctx.font = "500 18px sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillText(`${i + 1}月`, bx + bw / 2, chartY + 168);
+      if (count > 0) {
+        ctx.fillStyle = "#49372c";
+        ctx.font = "600 17px sans-serif";
+        ctx.fillText(String(count), bx + bw / 2, by - 10);
+      }
+    });
+    ctx.textAlign = "left";
+
+    // Companions + moods row
+    cy = chartY + chartH + 64;
+    ctx.fillStyle = "#46372c";
+    ctx.font = "700 28px 'Songti SC','STSong','SimSun',serif";
+    ctx.fillText("最常陪伴的小动物", 96, cy);
+    ctx.fillText("今年的心情底色", 640, cy);
+
+    const maxAnimal = sortedAnimals.length ? sortedAnimals[0][1] : 1;
+    sortedAnimals.slice(0, 4).forEach(([id, count], idx) => {
+      const a = getAnimal(id);
+      const ry = cy + 32 + idx * 66;
+      if (companionImgs[idx]) ctx.drawImage(companionImgs[idx], 96, ry, 46, 46);
+      ctx.fillStyle = "#46372c";
+      ctx.font = "600 22px sans-serif";
+      ctx.fillText(`${a.name}`, 156, ry + 30);
+      const barW = 280;
+      roundRectPath(ctx, 260, ry + 14, barW, 18, 9);
+      ctx.fillStyle = "#eee5d4";
+      ctx.fill();
+      roundRectPath(ctx, 260, ry + 14, Math.max(18, (count / maxAnimal) * barW), 18, 9);
+      ctx.fillStyle = a.palette.accent;
+      ctx.fill();
+      ctx.fillStyle = "#8a7862";
+      ctx.font = "600 20px sans-serif";
+      ctx.fillText(`${count} 篇`, 554, ry + 30);
+    });
+
+    if (sortedMoods.length) {
+      let mx = 640;
+      let my = cy + 36;
+      sortedMoods.forEach(([mood, count]) => {
+        const label = `${mood}  ${count}`;
+        ctx.font = "600 21px sans-serif";
+        const tw = ctx.measureText(label).width + 40;
+        if (mx + tw > width - 96) {
+          mx = 640;
+          my += 58;
+        }
+        roundRectPath(ctx, mx, my, tw, 44, 22);
+        ctx.fillStyle = "#f4e8d2";
+        ctx.fill();
+        ctx.fillStyle = "#5c4939";
+        ctx.fillText(label, mx + 20, my + 29);
+        mx += tw + 14;
+      });
+    } else {
+      ctx.fillStyle = "#9d8d78";
+      ctx.font = "400 22px sans-serif";
+      ctx.fillText("暂未标记心情", 640, cy + 68);
+    }
+
+    // Highlight moments
+    cy += 330;
+    ctx.fillStyle = "#46372c";
+    ctx.font = "700 28px 'Songti SC','STSong','SimSun',serif";
+    ctx.fillText("年度珍藏片段", 96, cy);
+    cy += 30;
+
+    highlights.forEach((e, idx) => {
+      const a = getAnimal(e.animal);
+      const boxH = 140;
+      ctx.save();
+      roundRectPath(ctx, 96, cy, width - 192, boxH, 20);
+      ctx.fillStyle = a.palette.cardBg;
+      ctx.fill();
+      ctx.strokeStyle = a.palette.border;
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      ctx.restore();
+
+      if (highlightBadges[idx]) {
+        ctx.drawImage(highlightBadges[idx], 120, cy + 22, 42, 42);
+      }
+      ctx.fillStyle = a.palette.muted;
+      ctx.font = "600 19px sans-serif";
+      ctx.fillText(`${e.date}  ·  ${a.name}${e.mood ? "  ·  " + e.mood : ""}`, 176, cy + 49);
+
+      const hasPhoto = Boolean(highlightPhotos[idx]);
+      const excerptW = hasPhoto ? width - 460 : width - 300;
+      ctx.fillStyle = a.palette.ink;
+      ctx.font = "400 25px 'Songti SC','STSong','SimSun',serif";
+      const lines = wrapParagraphs(ctx, String(e.text || "（仅照片记录）").replace(/\n+/g, " "), excerptW).slice(0, 2);
+      lines.forEach((ln, li) => {
+        ctx.fillText(ln, 124, cy + 88 + li * 34);
+      });
+
+      if (hasPhoto) {
+        drawCoverImage(ctx, highlightPhotos[idx], width - 250, cy + 16, 128, 108, 14);
+      }
+      cy += boxH + 22;
+    });
+
+    // Colophon + seal
+    drawVermilionSeal(ctx, width - 190, height - 168, 70, "珍藏");
+    ctx.fillStyle = "#9b8971";
+    ctx.font = "400 22px 'Songti SC','STSong','SimSun',serif";
+    ctx.fillText("愿这些平凡日子里的微光，陪你走过下一段四季。", 96, height - 122);
+
+    const filename = `little-days-${yearStr}-年度特刊.png`;
+    const result = await canvasToResult(canvas, filename);
+    if (options && options.autoDownload) {
+      downloadDataUrl(result.dataUrl, result.filename);
+    }
+    return result;
+  }
+
+  global.LittleDaysExporter = {
+    svgToImage,
+    wrapParagraphs,
+    drawCoverImage,
+    downloadDataUrl,
+    shareExportResult,
+    exportDiaryCardPNG,
+    exportAnnualSpecialPNG
+  };
+})(window);
+
+</script>
+  <script>
+/* app.js */
+(function (global) {
+  "use strict";
+
+  const { ANIMALS, normalizeAnimalId, getAnimal } = global.LittleDaysAnimals;
+  const { STICKERS, MOODS, WEATHERS, CARD_STYLES, PHOTO_LAYOUTS } = global.LittleDaysDecor;
+  const { renderCardHTML, escapeHtml } = global.LittleDaysLayout;
+  const {
+    exportDiaryCardPNG,
+    exportAnnualSpecialPNG,
+    downloadDataUrl,
+    shareExportResult
+  } = global.LittleDaysExporter;
+
+  const STORAGE_KEY = "littleDaysEntries";
+  const INIT_KEY = "littleDaysInitialized";
+
+  const $ = (id) => document.getElementById(id);
+
+  function pad2(n) {
+    return String(n).padStart(2, "0");
+  }
+
+  function dateKey(d) {
+    return `${d.getFullYear()}-${pad2(d.getMonth() + 1)}-${pad2(d.getDate())}`;
+  }
+
+  function currentTimeStr() {
+    const now = new Date();
+    return `${pad2(now.getHours())}:${pad2(now.getMinutes())}`;
+  }
+
+  function generateId() {
+    if (global.crypto && typeof global.crypto.randomUUID === "function") {
+      return global.crypto.randomUUID();
+    }
+    return "ld-" + Date.now() + "-" + Math.random().toString(36).slice(2, 9);
+  }
+
+  function normalizeEntry(raw) {
+    if (!raw || typeof raw !== "object") return null;
+    const photos = Array.isArray(raw.photos)
+      ? raw.photos.filter(Boolean)
+      : raw.photo
+        ? [raw.photo]
+        : [];
+    return {
+      id: raw.id || generateId(),
+      title: String(raw.title || ""),
+      text: String(raw.text || ""),
+      date: /^\d{4}-\d{2}-\d{2}$/.test(raw.date || "") ? raw.date : dateKey(new Date()),
+      time: /^\d{2}:\d{2}$/.test(raw.time || "") ? raw.time : "12:00",
+      animal: normalizeAnimalId(raw.animal),
+      mood: String(raw.mood || ""),
+      weather: String(raw.weather || ""),
+      style: raw.style || "auto",
+      photoLayout: raw.photoLayout || "auto",
+      stickers: Array.isArray(raw.stickers) ? raw.stickers.slice(0, 4) : [],
+      photos,
+      isDemo: Boolean(raw.isDemo)
+    };
+  }
+
+  function buildDemoEntries() {
+    const today = new Date();
+    const d0 = dateKey(today);
+    const d1 = dateKey(new Date(today.getFullYear(), today.getMonth(), Math.max(1, today.getDate() - 1)));
+    const d2 = dateKey(new Date(today.getFullYear(), today.getMonth(), Math.max(1, today.getDate() - 3)));
+    const d3 = dateKey(new Date(today.getFullYear(), Math.max(0, today.getMonth() - 1), 15));
+    return [
+      {
+        id: "demo-tsuki-1",
+        title: "慢下来的傍晚",
+        text: "泡了一杯热呼呼的桂花乌龙，坐在窗边看云慢慢变成橘粉色。\n原来什么也不急的日子，本身就很珍贵。",
+        date: d0,
+        time: "18:40",
+        animal: "tsuki",
+        mood: "治愈",
+        weather: "多云",
+        style: "auto",
+        photoLayout: "auto",
+        stickers: ["moon", "coffee"],
+        photos: [],
+        isDemo: true
+      },
+      {
+        id: "demo-myles-2",
+        title: "旧书店的意外收获",
+        text: "在街角二手书店翻到一本泛黄的散文集，书页里还夹着一枚风干的银杏叶。",
+        date: d1,
+        time: "15:20",
+        animal: "迈尔斯",
+        mood: "惊喜",
+        weather: "微风",
+        style: "auto",
+        photoLayout: "auto",
+        stickers: ["ginkgo", "star"],
+        photos: [],
+        isDemo: true
+      },
+      {
+        id: "demo-master-3",
+        title: "雨天喝茶",
+        text: "窗外淅淅沥沥，屋里安安静静。\n慢慢把手头的事做完，心情也跟着松了下来。",
+        date: d2,
+        time: "10:15",
+        animal: "老师傅",
+        mood: "平静",
+        weather: "微雨",
+        style: "auto",
+        photoLayout: "auto",
+        stickers: ["clover"],
+        photos: [],
+        isDemo: true
+      },
+      {
+        id: "demo-louis-4",
+        title: "写给下一季的信",
+        text: "希望接下来的日子里，依然能记得抬头看月亮、认真吃晚饭、及时记录小小的开心。",
+        date: d3,
+        time: "21:05",
+        animal: "路易",
+        mood: "期待",
+        weather: "雪天",
+        style: "auto",
+        photoLayout: "auto",
+        stickers: ["cloud", "heart"],
+        photos: [],
+        isDemo: true
+      }
+    ];
+  }
+
+  // State
+  let entries = [];
+  let selectedAnimal = "tsuki";
+  let selectedDate = new Date();
+  let viewMonth = new Date(selectedDate.getFullYear(), selectedDate.getMonth(), 1);
+  let activePage = "diary";
+  let editingId = null;
+  let editorAnimal = "tsuki";
+  let editorPhotos = [];
+  let editorStickers = [];
+  let currentExportResult = null;
+  let toastTimer = null;
+
+  function showToast(msg) {
+    const el = $("toast");
+    el.textContent = msg;
+    el.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+  }
+
+  function loadEntries() {
+    try {
+      const raw = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
+      if (Array.isArray(raw)) {
+        entries = raw.map(normalizeEntry).filter(Boolean);
+      }
+    } catch (_) {
+      entries = [];
+    }
+
+    const initialized = localStorage.getItem(INIT_KEY);
+    if (!initialized && entries.length === 0) {
+      entries = buildDemoEntries();
+      localStorage.setItem(INIT_KEY, "1");
+      saveEntries(true);
+    }
+  }
+
+  function saveEntries(silent) {
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(entries));
+      return true;
+    } catch (err) {
+      if (!silent) {
+        showToast("存储空间已满，请删除部分照片或先导出 JSON 备份。");
+      }
+      return false;
+    }
+  }
+
+  function updateDemoBanner() {
+    const hasDemo = entries.some((e) => e.isDemo);
+    const dismissed = localStorage.getItem("littleDaysDemoDismissed") === "1";
+    $("demoBanner").hidden = !hasDemo || dismissed;
+  }
+
+  function initSelectOptions() {
+    $("entryMood").innerHTML =
+      '<option value="">不标记</option>' +
+      MOODS.map((m) => `<option value="${escapeHtml(m)}">${escapeHtml(m)}</option>`).join("");
+
+    $("entryWeather").innerHTML =
+      '<option value="">不标记</option>' +
+      WEATHERS.map((w) => `<option value="${escapeHtml(w)}">${escapeHtml(w)}</option>`).join("");
+
+    $("entryStyle").innerHTML = CARD_STYLES.map(
+      (s) => `<option value="${escapeHtml(s.id)}">${escapeHtml(s.label)}</option>`
+    ).join("");
+
+    $("entryPhotoLayout").innerHTML = PHOTO_LAYOUTS.map(
+      (l) => `<option value="${escapeHtml(l.id)}">${escapeHtml(l.label)}</option>`
+    ).join("");
+
+    $("filterAnimal").innerHTML =
+      '<option value="">全部小动物</option>' +
+      ANIMALS.map((a) => `<option value="${escapeHtml(a.id)}">${escapeHtml(a.name)}</option>`).join("");
+
+    $("filterMood").innerHTML =
+      '<option value="">全部心情</option>' +
+      MOODS.map((m) => `<option value="${escapeHtml(m)}">${escapeHtml(m)}</option>`).join("");
+
+    $("filterStyle").innerHTML =
+      '<option value="">全部卡片样式</option>' +
+      CARD_STYLES.map((s) => `<option value="${escapeHtml(s.id)}">${escapeHtml(s.label)}</option>`).join("");
+  }
+
+  function renderSidebarAnimals() {
+    $("animals").innerHTML = ANIMALS.map(
+      (a) => `<button type="button" class="animal-item ${a.id === selectedAnimal ? "selected" : ""}" data-animal="${escapeHtml(a.id)}">
+        <span class="badge">${a.badgeSvg}</span>
+        <span class="meta"><strong>${escapeHtml(a.name)}</strong><small>${escapeHtml(a.species)}</small></span>
+      </button>`
+    ).join("");
+
+    $("animals").querySelectorAll(".animal-item").forEach((btn) => {
+      btn.onclick = () => {
+        selectedAnimal = btn.dataset.animal;
+        syncProfile();
+        renderSidebarAnimals();
+      };
+    });
+
+    const mobileStrip = $("mobileAnimalStrip");
+    if (mobileStrip) {
+      mobileStrip.innerHTML = ANIMALS.map(
+        (a) => `<button type="button" class="animal-chip ${a.id === selectedAnimal ? "active" : ""}" data-mobile-animal="${escapeHtml(a.id)}">
+          <span class="chip-badge">${a.badgeSvg}</span>
+          <span>${escapeHtml(a.name)}</span>
+        </button>`
+      ).join("");
+      mobileStrip.querySelectorAll(".animal-chip").forEach((btn) => {
+        btn.onclick = () => {
+          selectedAnimal = btn.dataset.mobileAnimal;
+          syncProfile();
+          renderSidebarAnimals();
+        };
+      });
+    }
+  }
+
+  function syncProfile() {
+    const a = getAnimal(selectedAnimal);
+    $("currentAvatar").innerHTML = a.badgeSvg;
+    $("currentName").textContent = a.name;
+    $("currentTagline").textContent = a.tagline;
+  }
+
+  function buildCalendarHTML(isFull) {
+    const y = viewMonth.getFullYear();
+    const m = viewMonth.getMonth();
+    const first = new Date(y, m, 1);
+    const start = (first.getDay() + 6) % 7;
+    const daysInMonth = new Date(y, m + 1, 0).getDate();
+    const selectedKey = dateKey(selectedDate);
+
+    let html = ["一", "二", "三", "四", "五", "六", "日"]
+      .map((d) => `<div class="day-name">${d}</div>`)
+      .join("");
+
+    for (let i = 0; i < start; i++) html += "<div></div>";
+
+    for (let d = 1; d <= daysInMonth; d++) {
+      const key = `${y}-${pad2(m + 1)}-${pad2(d)}`;
+      const dayList = entries.filter((e) => e.date === key);
+      const has = dayList.length > 0;
+      const chosen = key === selectedKey;
+      const firstAnimal = has ? getAnimal(dayList[0].animal) : null;
+      const firstMood = has ? dayList.find((x) => x.mood)?.mood || "" : "";
+
+      html += `<button type="button" class="day-cell ${has ? "has" : ""} ${chosen ? "chosen" : ""}" data-date="${key}">
+        <span>${d}</span>
+        ${has && dayList.length > 1 ? `<span class="day-count">${dayList.length}</span>` : ""}
+        ${firstAnimal ? `<span class="day-badge">${firstAnimal.badgeSvg}</span>` : ""}
+        ${isFull && firstMood ? `<span class="day-mood">${escapeHtml(firstMood)}</span>` : ""}
+      </button>`;
+    }
+
+    return { html, y, m };
+  }
+
+  function renderCalendars() {
+    const compact = buildCalendarHTML(false);
+    $("monthLabel").textContent = `${compact.y}年${compact.m + 1}月`;
+    $("calendarGrid").innerHTML = compact.html;
+
+    const full = buildCalendarHTML(true);
+    $("fullMonthLabel").textContent = `${full.y}年${full.m + 1}月`;
+    $("fullCalendarGrid").innerHTML = full.html;
+
+    const monthPrefix = `${full.y}-${pad2(full.m + 1)}`;
+    const monthEntries = entries.filter((e) => e.date.startsWith(monthPrefix));
+    const monthDays = new Set(monthEntries.map((e) => e.date)).size;
+    $("fullMonthStats").textContent = `本月记录 ${monthEntries.length} 篇 · ${monthDays} 天`;
+
+    [$("calendarGrid"), $("fullCalendarGrid")].forEach((grid) => {
+      grid.querySelectorAll(".day-cell[data-date]").forEach((btn) => {
+        btn.onclick = () => {
+          selectedDate = new Date(btn.dataset.date + "T12:00:00");
+          viewMonth = new Date(selectedDate.getFullYear(), selectedDate.getMonth(), 1);
+          renderAll();
+        };
+      });
+    });
+  }
+
+  function bindCardActions(container) {
+    container.querySelectorAll("[data-action]").forEach((btn) => {
+      const action = btn.dataset.action;
+      const id = btn.dataset.id;
+      const entry = entries.find((e) => e.id === id);
+      if (!entry) return;
+      btn.onclick = async () => {
+        if (action === "edit") {
+          openEditor(entry);
+        } else if (action === "export") {
+          showToast("正在生成高清卡片 PNG……");
+          try {
+            const result = await exportDiaryCardPNG(entry);
+            if (result) openExportPreview(result, `${entry.date} · ${getAnimal(entry.animal).name} 卡片`);
+          } catch (err) {
+            showToast("导出失败，请稍后重试。");
+          }
+        } else if (action === "delete") {
+          if (confirm("确定删除这篇日记吗？删除后无法恢复。")) {
+            entries = entries.filter((e) => e.id !== id);
+            saveEntries();
+            renderAll();
+            showToast("已删除该条日记");
+          }
+        }
+      };
+    });
+  }
+
+  function renderEmptyHTML(text) {
+    const a = getAnimal(selectedAnimal);
+    return `<div class="empty-state">
+      <div class="empty-avatar">${a.portraitSvg}</div>
+      <p>${escapeHtml(text)}</p>
+    </div>`;
+  }
+
+  function renderDayEntries(container, titleEl, countEl) {
+    const key = dateKey(selectedDate);
+    const list = entries
+      .filter((e) => e.date === key)
+      .sort((a, b) => a.time.localeCompare(b.time));
+
+    titleEl.textContent = `${selectedDate.getMonth() + 1}月${selectedDate.getDate()}日 · 手账记录`;
+    countEl.textContent = `${list.length} 条记录`;
+
+    if (!list.length) {
+      container.innerHTML = renderEmptyHTML("这一天还没有留下记录，点击右上角「写日记」吧。");
+      return;
+    }
+
+    container.innerHTML = list.map((e) => renderCardHTML(e, { showActions: true })).join("");
+    bindCardActions(container);
+  }
+
+  function renderArchive() {
+    const q = ($("searchInput").value || "").trim().toLowerCase();
+    const fAnimal = $("filterAnimal").value;
+    const fMood = $("filterMood").value;
+    const fStyle = $("filterStyle").value;
+
+    const list = entries
+      .filter((e) => {
+        if (fAnimal && e.animal !== fAnimal) return false;
+        if (fMood && e.mood !== fMood) return false;
+        if (fStyle && (e.style || "auto") !== fStyle) return false;
+        if (q) {
+          const hay = `${e.title} ${e.text} ${e.mood} ${e.weather} ${e.date}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      })
+      .sort((a, b) => (b.date + b.time).localeCompare(a.date + a.time));
+
+    $("archiveCountLabel").textContent = `共找到 ${list.length} 条记录`;
+    if (!list.length) {
+      $("archiveEntries").innerHTML = renderEmptyHTML("没有符合筛选条件的记录。");
+      return;
+    }
+    $("archiveEntries").innerHTML = list.map((e) => renderCardHTML(e, { showActions: true })).join("");
+    bindCardActions($("archiveEntries"));
+  }
+
+  function getAvailableYears() {
+    const years = new Set([String(new Date().getFullYear())]);
+    entries.forEach((e) => {
+      const y = String(e.date || "").slice(0, 4);
+      if (/^\d{4}$/.test(y)) years.add(y);
+    });
+    return [...years].sort((a, b) => b.localeCompare(a));
+  }
+
+  function renderSummary() {
+    const years = getAvailableYears();
+    const sel = $("summaryYearSelect");
+    const prev = sel.value;
+    sel.innerHTML = years.map((y) => `<option value="${y}">${y} 年</option>`).join("");
+    sel.value = years.includes(prev) ? prev : years[0];
+    const year = sel.value;
+
+    const list = entries.filter((e) => String(e.date || "").startsWith(year));
+    const days = new Set(list.map((e) => e.date)).size;
+    const words = list.reduce((n, e) => n + String(e.text || "").replace(/\s/g, "").length, 0);
+    const photos = list.reduce((n, e) => n + (Array.isArray(e.photos) ? e.photos.length : 0), 0);
+
+    const monthCounts = new Array(12).fill(0);
+    const animalCounts = {};
+    const moodCounts = {};
+
+    list.forEach((e) => {
+      const m = parseInt(String(e.date).slice(5, 7), 10);
+      if (m >= 1 && m <= 12) monthCounts[m - 1]++;
+      const a = getAnimal(e.animal);
+      animalCounts[a.id] = (animalCounts[a.id] || 0) + 1;
+      if (e.mood) moodCounts[e.mood] = (moodCounts[e.mood] || 0) + 1;
+    });
+
+    const sortedAnimals = Object.entries(animalCounts).sort((a, b) => b[1] - a[1]);
+    const topAnimal = sortedAnimals.length ? getAnimal(sortedAnimals[0][0]) : getAnimal(selectedAnimal);
+
+    $("summaryHeading").textContent = `${year} 年度特刊`;
+    $("summarySubtitle").textContent = list.length
+      ? `这一年你留下了 ${list.length} 段日常，最常陪伴你的是 ${topAnimal.name}。`
+      : "这一年还没有日记记录，从今天开始写下第一段吧。";
+    $("daysCount").textContent = days;
+    $("wordsCount").textContent = words;
+    $("photosCount").textContent = photos;
+    $("topAnimalBadge").innerHTML = topAnimal.badgeSvg;
+    $("topAnimalName").textContent = topAnimal.name;
+
+    const maxMonth = Math.max(1, ...monthCounts);
+    $("monthChart").innerHTML = monthCounts
+      .map((count, i) => {
+        const pct = Math.round((count / maxMonth) * 100);
+        return `<div class="month-bar-col">
+          <span class="month-bar-count">${count || ""}</span>
+          <div class="month-bar-track"><div class="month-bar-fill" style="height:${count ? Math.max(10, pct) : 0}%;background:${topAnimal.palette.accent}"></div></div>
+          <span class="month-bar-label">${i + 1}月</span>
+        </div>`;
+      })
+      .join("");
+
+    const maxAnimal = sortedAnimals.length ? sortedAnimals[0][1] : 1;
+    $("companionList").innerHTML = sortedAnimals.length
+      ? sortedAnimals
+          .map(([id, count]) => {
+            const a = getAnimal(id);
+            const pct = Math.round((count / maxAnimal) * 100);
+            return `<div class="companion-row">
+              <span class="mini-badge">${a.badgeSvg}</span>
+              <strong>${escapeHtml(a.name)}</strong>
+              <div class="companion-bar"><i style="width:${pct}%;background:${a.palette.accent}"></i></div>
+              <span class="muted">${count} 篇</span>
+            </div>`;
+          })
+          .join("")
+      : '<p class="muted">暂无数据</p>';
+
+    const sortedMoods = Object.entries(moodCounts).sort((a, b) => b[1] - a[1]);
+    $("moodCloud").innerHTML = sortedMoods.length
+      ? sortedMoods
+          .map(([m, c]) => `<span class="mood-tag">${escapeHtml(m)} · ${c}</span>`)
+          .join("")
+      : '<p class="muted">还没有标记心情</p>';
+
+    const highlights = list
+      .slice()
+      .sort((a, b) => {
+        const sa = (a.photos.length ? 300 : 0) + a.text.length;
+        const sb = (b.photos.length ? 300 : 0) + b.text.length;
+        return sb - sa;
+      })
+      .slice(0, 5);
+
+    $("highlightsList").innerHTML = highlights.length
+      ? highlights
+          .map((e) => {
+            const a = getAnimal(e.animal);
+            const thumb = e.photos.length
+              ? `<img class="hl-thumb" src="${escapeHtml(e.photos[0])}" alt="片段配图">`
+              : "";
+            return `<div class="highlight-item">
+              <span class="mini-badge">${a.badgeSvg}</span>
+              <div class="hl-body">
+                <div class="hl-meta">${escapeHtml(e.date)} · ${escapeHtml(a.name)}${e.mood ? " · " + escapeHtml(e.mood) : ""}</div>
+                <div class="hl-text">${escapeHtml(e.title || e.text || "（照片记录）")}</div>
+              </div>
+              ${thumb}
+            </div>`;
+          })
+          .join("")
+      : '<p class="muted">这一年还没有可展示的珍藏片段</p>';
+  }
+
+  function renderAll() {
+    updateDemoBanner();
+    syncProfile();
+    renderSidebarAnimals();
+    renderCalendars();
+    renderDayEntries($("entries"), $("dateTitle"), $("countLabel"));
+    renderDayEntries($("fullCalendarEntries"), $("fullDateTitle"), $("fullCountLabel"));
+    renderArchive();
+    renderSummary();
+  }
+
+  function openExportPreview(result, titleText) {
+    currentExportResult = result;
+    $("exportPreviewTitle").textContent = titleText || "高清导出预览";
+    $("exportPreviewImg").src = result.dataUrl;
+    $("exportPreviewOverlay").classList.add("show");
+  }
+
+  function closeExportPreview() {
+    $("exportPreviewOverlay").classList.remove("show");
+    currentExportResult = null;
+  }
+
+  function switchPage(page) {
+    activePage = page;
+    document.querySelectorAll(".nav button, #mobileTabBar button").forEach((b) => {
+      b.classList.toggle("active", b.dataset.page === page);
+    });
+    $("diaryPage").hidden = page !== "diary";
+    $("calendarPage").hidden = page !== "calendar";
+    $("archivePage").hidden = page !== "archive";
+    $("summaryPage").hidden = page !== "summary";
+
+    const titles = {
+      diary: ["今天的记录", "每一段日常，都值得被认真收藏。"],
+      calendar: ["日历视图", "翻一翻那些被小动物标记的日子。"],
+      archive: ["全部手账", "按关键字、小动物、心情或样式查找过往。"],
+      summary: ["年度特刊", "把这一年的小小瞬间，装订成杂志长图。"]
+    };
+    $("pageTitle").textContent = titles[page][0];
+    $("subtitle").textContent = titles[page][1];
+    renderAll();
+  }
+
+  // Editor helpers
+  function renderEditorAnimalPicker() {
+    $("animalPicker").innerHTML = ANIMALS.map(
+      (a) => `<button type="button" class="animal-chip ${a.id === editorAnimal ? "active" : ""}" data-pick-animal="${escapeHtml(a.id)}">
+        <span class="chip-badge">${a.badgeSvg}</span>
+        <span>${escapeHtml(a.name)}</span>
+      </button>`
+    ).join("");
+    $("animalPicker").querySelectorAll(".animal-chip").forEach((btn) => {
+      btn.onclick = () => {
+        editorAnimal = btn.dataset.pickAnimal;
+        renderEditorAnimalPicker();
+        updateLivePreview();
+      };
+    });
+  }
+
+  function renderStickerPicker() {
+    $("stickerPicker").innerHTML = STICKERS.map(
+      (st) => `<button type="button" class="sticker-btn ${editorStickers.includes(st.id) ? "active" : ""}" data-sticker="${escapeHtml(st.id)}" title="${escapeHtml(st.label)}">${st.svg}</button>`
+    ).join("");
+    $("stickerPicker").querySelectorAll(".sticker-btn").forEach((btn) => {
+      btn.onclick = () => {
+        const id = btn.dataset.sticker;
+        if (editorStickers.includes(id)) {
+          editorStickers = editorStickers.filter((x) => x !== id);
+        } else {
+          if (editorStickers.length >= 4) {
+            showToast("每篇日记最多选择 4 张贴纸哦");
+            return;
+          }
+          editorStickers.push(id);
+        }
+        renderStickerPicker();
+        updateLivePreview();
+      };
+    });
+  }
+
+  function renderPhotoManageStrip() {
+    $("photoManageStrip").innerHTML = editorPhotos
+      .map(
+        (src, i) => `<div class="photo-thumb-card">
+          <img src="${escapeHtml(src)}" alt="已选照片 ${i + 1}">
+          <div class="photo-thumb-actions">
+            <button type="button" data-move="left" data-idx="${i}" ${i === 0 ? "disabled" : ""}>←</button>
+            <button type="button" data-move="right" data-idx="${i}" ${i === editorPhotos.length - 1 ? "disabled" : ""}>→</button>
+            <button type="button" data-move="del" data-idx="${i}">×</button>
+          </div>
+        </div>`
+      )
+      .join("");
+
+    $("photoManageStrip").querySelectorAll("[data-move]").forEach((btn) => {
+      btn.onclick = () => {
+        const idx = Number(btn.dataset.idx);
+        const op = btn.dataset.move;
+        if (op === "del") {
+          editorPhotos.splice(idx, 1);
+        } else if (op === "left" && idx > 0) {
+          const tmp = editorPhotos[idx - 1];
+          editorPhotos[idx - 1] = editorPhotos[idx];
+          editorPhotos[idx] = tmp;
+        } else if (op === "right" && idx < editorPhotos.length - 1) {
+          const tmp = editorPhotos[idx + 1];
+          editorPhotos[idx + 1] = editorPhotos[idx];
+          editorPhotos[idx] = tmp;
+        }
+        renderPhotoManageStrip();
+        updateLivePreview();
+      };
+    });
+  }
+
+  function updateLivePreview() {
+    const draft = {
+      title: $("entryTitle").value,
+      text: $("entryContent").value,
+      date: $("entryDate").value || dateKey(selectedDate),
+      time: $("entryTime").value || currentTimeStr(),
+      animal: editorAnimal,
+      mood: $("entryMood").value,
+      weather: $("entryWeather").value,
+      style: $("entryStyle").value,
+      photoLayout: $("entryPhotoLayout").value,
+      stickers: editorStickers,
+      photos: editorPhotos
+    };
+    $("livePreview").innerHTML = renderCardHTML(draft, { preview: true, showActions: false });
+  }
+
+  function openEditor(entry) {
+    editingId = entry ? entry.id : null;
+    $("modalTitle").textContent = entry ? "编辑日记" : "写下一段日常";
+    $("entryTitle").value = entry ? entry.title : "";
+    $("entryContent").value = entry ? entry.text : "";
+    $("entryDate").value = entry ? entry.date : dateKey(selectedDate);
+    $("entryTime").value = entry ? entry.time : currentTimeStr();
+    editorAnimal = entry ? normalizeAnimalId(entry.animal) : selectedAnimal;
+    $("entryMood").value = entry ? entry.mood : "";
+    $("entryWeather").value = entry ? entry.weather : "";
+    $("entryStyle").value = entry ? entry.style || "auto" : "auto";
+    $("entryPhotoLayout").value = entry ? entry.photoLayout || "auto" : "auto";
+    editorPhotos = entry ? entry.photos.slice() : [];
+    editorStickers = entry ? entry.stickers.slice() : [];
+    $("entryPhotos").value = "";
+
+    renderEditorAnimalPicker();
+    renderStickerPicker();
+    renderPhotoManageStrip();
+    updateLivePreview();
+    $("editorOverlay").classList.add("show");
+  }
+
+  function closeEditor() {
+    $("editorOverlay").classList.remove("show");
+  }
+
+  function compressImageFile(file) {
+    return new Promise((resolve) => {
+      const reader = new FileReader();
+      reader.onload = () => {
+        const img = new Image();
+        img.onload = () => {
+          const maxDim = 1200;
+          let w = img.width;
+          let h = img.height;
+          if (w > maxDim || h > maxDim) {
+            const ratio = Math.min(maxDim / w, maxDim / h);
+            w = Math.round(w * ratio);
+            h = Math.round(h * ratio);
+          }
+          const canvas = document.createElement("canvas");
+          canvas.width = w;
+          canvas.height = h;
+          const ctx = canvas.getContext("2d");
+          ctx.drawImage(img, 0, 0, w, h);
+          try {
+            resolve(canvas.toDataURL("image/jpeg", 0.85));
+          } catch (_) {
+            resolve(reader.result);
+          }
+        };
+        img.onerror = () => resolve(reader.result);
+        img.src = reader.result;
+      };
+      reader.onerror = () => resolve(null);
+      reader.readAsDataURL(file);
+    });
+  }
+
+  function bindEvents() {
+    document.querySelectorAll(".nav button, #mobileTabBar button").forEach((btn) => {
+      btn.onclick = () => switchPage(btn.dataset.page);
+    });
+
+    $("mobileToolsBtn").onclick = () => $("toolsOverlay").classList.add("show");
+    $("closeToolsModalBtn").onclick = () => $("toolsOverlay").classList.remove("show");
+    $("toolsOverlay").onclick = (e) => {
+      if (e.target === $("toolsOverlay")) $("toolsOverlay").classList.remove("show");
+    };
+    $("mobileExportBackupBtn").onclick = () => {
+      $("exportBackupBtn").click();
+      $("toolsOverlay").classList.remove("show");
+    };
+    $("mobileImportBackupBtn").onclick = () => {
+      $("importBackupBtn").click();
+      $("toolsOverlay").classList.remove("show");
+    };
+
+    $("closeExportModalBtn").onclick = closeExportPreview;
+    $("exportPreviewOverlay").onclick = (e) => {
+      if (e.target === $("exportPreviewOverlay")) closeExportPreview();
+    };
+    $("exportDownloadBtn").onclick = () => {
+      if (!currentExportResult) return;
+      downloadDataUrl(currentExportResult.dataUrl, currentExportResult.filename);
+      showToast("PNG 图片已开始下载");
+    };
+    $("exportShareBtn").onclick = async () => {
+      if (!currentExportResult) return;
+      const shared = await shareExportResult(currentExportResult);
+      if (!shared) {
+        downloadDataUrl(currentExportResult.dataUrl, currentExportResult.filename);
+        showToast("当前环境不支持系统分享，已为你触发下载；iPhone 可直接长按上方图片存储到照片。");
+      }
+    };
+
+    $("togglePreviewBtn").onclick = () => {
+      const col = $("editorPreviewCol");
+      const collapsed = col.classList.toggle("preview-collapsed");
+      $("togglePreviewBtn").textContent = collapsed ? "展开预览" : "收起预览";
+    };
+
+    $("newEntryBtn").onclick = () => openEditor(null);
+    $("cancelBtn").onclick = closeEditor;
+    $("closeModalBtn").onclick = closeEditor;
+    $("editorOverlay").onclick = (e) => {
+      if (e.target === $("editorOverlay")) closeEditor();
+    };
+
+    ["entryTitle", "entryContent", "entryDate", "entryTime", "entryMood", "entryWeather", "entryStyle", "entryPhotoLayout"].forEach(
+      (id) => {
+        $(id).addEventListener("input", updateLivePreview);
+        $(id).addEventListener("change", updateLivePreview);
+      }
+    );
+
+    $("entryPhotos").onchange = async (e) => {
+      const files = [...(e.target.files || [])];
+      if (!files.length) return;
+      showToast("正在优化照片尺寸……");
+      const compressed = await Promise.all(files.map(compressImageFile));
+      editorPhotos = editorPhotos.concat(compressed.filter(Boolean)).slice(0, 6);
+      $("entryPhotos").value = "";
+      renderPhotoManageStrip();
+      updateLivePreview();
+    };
+
+    $("saveBtn").onclick = () => {
+      const title = $("entryTitle").value.trim();
+      const text = $("entryContent").value.trim();
+      if (!title && !text && !editorPhotos.length) {
+        showToast("请先写点文字或添加至少一张照片吧。");
+        return;
+      }
+      const next = {
+        id: editingId || generateId(),
+        title,
+        text,
+        date: $("entryDate").value || dateKey(selectedDate),
+        time: $("entryTime").value || currentTimeStr(),
+        animal: editorAnimal,
+        mood: $("entryMood").value,
+        weather: $("entryWeather").value,
+        style: $("entryStyle").value || "auto",
+        photoLayout: $("entryPhotoLayout").value || "auto",
+        stickers: editorStickers.slice(0, 4),
+        photos: editorPhotos.slice(),
+        isDemo: false
+      };
+
+      if (editingId) {
+        entries = entries.map((e) => (e.id === editingId ? next : e));
+      } else {
+        entries.push(next);
+      }
+
+      selectedDate = new Date(next.date + "T12:00:00");
+      viewMonth = new Date(selectedDate.getFullYear(), selectedDate.getMonth(), 1);
+      selectedAnimal = next.animal;
+      if (saveEntries()) {
+        closeEditor();
+        renderAll();
+        showToast(editingId ? "已更新日记" : "已收藏这段日常");
+      }
+    };
+
+    $("prevMonthBtn").onclick = () => {
+      viewMonth = new Date(viewMonth.getFullYear(), viewMonth.getMonth() - 1, 1);
+      renderCalendars();
+    };
+    $("nextMonthBtn").onclick = () => {
+      viewMonth = new Date(viewMonth.getFullYear(), viewMonth.getMonth() + 1, 1);
+      renderCalendars();
+    };
+    $("fullPrevMonthBtn").onclick = $("prevMonthBtn").onclick;
+    $("fullNextMonthBtn").onclick = $("nextMonthBtn").onclick;
+    $("todayBtn").onclick = () => {
+      selectedDate = new Date();
+      viewMonth = new Date(selectedDate.getFullYear(), selectedDate.getMonth(), 1);
+      renderAll();
+    };
+
+    ["searchInput", "filterAnimal", "filterMood", "filterStyle"].forEach((id) => {
+      $(id).addEventListener("input", renderArchive);
+      $(id).addEventListener("change", renderArchive);
+    });
+
+    $("summaryYearSelect").onchange = renderSummary;
+
+    $("exportSummaryPngBtn").onclick = async () => {
+      const year = $("summaryYearSelect").value || String(new Date().getFullYear());
+      showToast("正在生成高清年度特刊 PNG……");
+      try {
+        const result = await exportAnnualSpecialPNG(entries, year);
+        if (result) openExportPreview(result, `${year} 年度特刊长图`);
+      } catch (_) {
+        showToast("生成失败，请稍后重试。");
+      }
+    };
+
+    $("exportSummaryTxtBtn").onclick = () => {
+      const year = $("summaryYearSelect").value || String(new Date().getFullYear());
+      const list = entries
+        .filter((e) => e.date.startsWith(year))
+        .sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
+      const lines = [
+        `little days · ${year} 年度特刊`,
+        `记录篇数：${list.length}`,
+        `记录天数：${new Set(list.map((e) => e.date)).size}`,
+        `累计字数：${list.reduce((n, e) => n + e.text.replace(/\s/g, "").length, 0)}`,
+        "",
+        ...list.map(
+          (e) =>
+            `[${e.date} ${e.time} · ${getAnimal(e.animal).name}${e.mood ? " · " + e.mood : ""}]\n${
+              e.title ? e.title + "\n" : ""
+            }${e.text}\n`
+        )
+      ];
+      const blob = new Blob([lines.join("\n")], { type: "text/plain;charset=utf-8" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `little-days-${year}-年度特刊.txt`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(a.href);
+    };
+
+    $("exportBackupBtn").onclick = () => {
+      const blob = new Blob([JSON.stringify({ version: 4, exportedAt: new Date().toISOString(), entries }, null, 2)], {
+        type: "application/json;charset=utf-8"
+      });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      a.download = `little-days-backup-${dateKey(new Date())}.json`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(a.href);
+      showToast("JSON 备份已导出");
+    };
+
+    $("importBackupBtn").onclick = () => $("importBackupInput").click();
+    $("importBackupInput").onchange = (e) => {
+      const file = e.target.files && e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = () => {
+        try {
+          const parsed = JSON.parse(String(reader.result || "{}"));
+          const list = Array.isArray(parsed) ? parsed : parsed.entries;
+          if (!Array.isArray(list)) throw new Error("invalid");
+          const existingIds = new Set(entries.map((x) => x.id));
+          let added = 0;
+          list.forEach((raw) => {
+            const norm = normalizeEntry(raw);
+            if (norm && !existingIds.has(norm.id)) {
+              entries.push(norm);
+              existingIds.add(norm.id);
+              added++;
+            }
+          });
+          saveEntries();
+          renderAll();
+          showToast(`成功导入 ${added} 条新日记`);
+        } catch (_) {
+          showToast("备份文件格式不正确");
+        }
+      };
+      reader.readAsText(file, "utf-8");
+      e.target.value = "";
+    };
+
+    $("clearDemoBtn").onclick = () => {
+      if (confirm("确定清空所有示例手账吗？你自己的记录会完整保留。")) {
+        entries = entries.filter((e) => !e.isDemo);
+        saveEntries();
+        renderAll();
+        showToast("已清空示例手账");
+      }
+    };
+
+    $("dismissDemoBtn").onclick = () => {
+      localStorage.setItem("littleDaysDemoDismissed", "1");
+      updateDemoBanner();
+    };
+  }
+
+  function registerServiceWorker() {
+    try {
+      const proto = global.location && global.location.protocol;
+      const host = global.location && global.location.hostname;
+      if (
+        "serviceWorker" in navigator &&
+        (proto === "https:" || host === "localhost" || host === "127.0.0.1")
+      ) {
+        navigator.serviceWorker.register("sw.js").catch(() => {});
+      }
+    } catch (_) {}
+  }
+
+  function init() {
+    loadEntries();
+    initSelectOptions();
+    bindEvents();
+    renderAll();
+    registerServiceWorker();
+  }
+
+  init();
+})(window);
+
+</script>
+</body>
+</html>

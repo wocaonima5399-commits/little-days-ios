@@ -1,0 +1,24 @@
+{
+  "name": "little days · 小动物日记手账",
+  "short_name": "小日子",
+  "description": "仿小动物手账风格的自动排版日记应用，支持 7 只小动物专属排版、多图拼图、贴纸、高清卡片 PNG 导出与年度特刊。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#fffdf7",
+  "theme_color": "#fffcf3",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
